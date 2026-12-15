@@ -1,0 +1,16 @@
+name: retail_forecast
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - sqlalchemy
+  - psycopg2
+  - statsmodels
+  - matplotlib
+
+# Recreate with:
+#   conda env create -f environment.yml
+#   conda activate retail_forecast
