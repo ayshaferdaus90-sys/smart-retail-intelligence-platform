@@ -7,7 +7,7 @@ Python-based sales forecasting model, and a deployed REST API.
 > **CV / resume one-liner:**
 > Designed and built a 4-layer retail analytics platform — PostgreSQL data
 > model, Power BI dashboard, and a Holt-Winters sales forecasting model
-> deployed as a live REST API (FastAPI + Docker) on \<hosting provider\>.
+> deployed as a live REST API (FastAPI + Docker) on Render.
 
 ## Layers
 
@@ -56,7 +56,7 @@ Python-based sales forecasting model, and a deployed REST API.
      the model every time.
    - Containerized with a `Dockerfile`; `render.yaml` is a ready-made
      Render Blueprint for one-step deployment.
-   - **Live URL:** _see badge at the top of this README once deployed_
+   - **Live URL:** https://smart-retail-forecast-api.onrender.com (see /docs for interactive Swagger UI)
 
 ## Tech Stack
 
