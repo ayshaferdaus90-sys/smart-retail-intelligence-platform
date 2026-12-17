@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>আয়শার দোকান — বিক্রি পূর্বাভাস</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<style>
+  :root {
+    --bg: #faf7f5;
+    --card: #ffffff;
+    --ink: #2b2420;
+    --muted: #8a7f78;
+    --accent: #b5486f;
+    --accent2: #d99a3f;
+    --accent3: #4f8a6d;
+    --border: #eee0d8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Noto Sans Bengali", "Hind Siliguri", system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    padding: 24px;
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; }
+  header {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+  header h1 {
+    font-size: 26px;
+    margin: 0 0 6px;
+  }
+  header p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 15px;
+  }
+  .status {
+    text-align: center;
+    padding: 40px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  .status.error { color: #b33; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px 18px 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  .card h2 {
+    font-size: 17px;
+    margin: 0 0 2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .card .sub {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .dot { width: 10px; height: 10px; border-radius: 50%; display:inline-block; }
+  .kpi-row {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0 14px;
+  }
+  .kpi {
+    flex: 1;
+    background: #faf5f0;
+    border-radius: 10px;
+    padding: 8px 10px;
+    text-align: center;
+  }
+  .kpi .label { font-size: 11px; color: var(--muted); }
+  .kpi .value { font-size: 16px; font-weight: 700; margin-top: 2px; }
+  .up { color: #2f7a4f; }
+  .down { color: #b33; }
+  canvas { max-height: 220px; }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 30px;
+    line-height: 1.6;
+  }
+  .refresh-btn {
+    display: block;
+    margin: 0 auto 20px;
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 999px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .refresh-btn:hover { opacity: 0.9; }
+  .total-card {
+    background: linear-gradient(135deg, var(--accent), #8a3454);
+    color: white;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  .total-card .label { opacity: 0.85; font-size: 13px; }
+  .total-card .value { font-size: 30px; font-weight: 700; margin-top: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🧵 আয়শার দোকান — বিক্রি ও পূর্বাভাস</h1>
+    <p>লাইভ ডাটা — Smart Retail Intelligence Platform API থেকে সরাসরি</p>
+  </header>
+
+  <button class="refresh-btn" onclick="loadAll()">🔄 রিফ্রেশ করুন</button>
+
+  <div id="status" class="status">ডাটা লোড হচ্ছে... (প্রথমবার ৩০-৬০ সেকেন্ড লাগতে পারে, সার্ভার জেগে উঠছে)</div>
+  <div id="content" style="display:none;">
+    <div id="totalCard" class="total-card">
+      <div class="label">এই মাসের মোট বিক্রি (সব মিলিয়ে)</div>
+      <div class="value" id="totalValue">—</div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+
+  <footer>
+    ডাটা সোর্স: <code>smart-retail-forecast-api.onrender.com</code> (Holt-Winters মডেল, Supabase ক্লাউড ডাটাবেস) ·
+    পূর্বাভাস শুধু অনুমান, নিশ্চিত সংখ্যা না।
+  </footer>
+</div>
+
+<script>
+const API_BASE = "https://smart-retail-forecast-api.onrender.com";
+const COLORS = {
+  "Pakistani Dress": "#b5486f",
+  "Saree": "#d99a3f",
+  "Shoes": "#4f8a6d"
+};
+const bnMonths = ["জান","ফেব্রু","মার্চ","এপ্রিল","মে","জুন","জুলাই","আগস্ট","সেপ্টে","অক্টো","নভে","ডিসে"];
+
+function fmtMonth(dateStr) {
+  const d = new Date(dateStr);
+  return bnMonths[d.getMonth()] + " '" + String(d.getFullYear()).slice(2);
+}
+function fmtTaka(n) {
+  return "৳" + Math.round(n).toLocaleString("en-US");
+}
+
+const charts = {};
+
+async function loadAll() {
+  const statusEl = document.getElementById("status");
+  const contentEl = document.getElementById("content");
+  statusEl.style.display = "block";
+  statusEl.className = "status";
+  statusEl.textContent = "ডাটা লোড হচ্ছে... (প্রথমবার ৩০-৬০ সেকেন্ড লাগতে পারে, সার্ভার জেগে উঠছে)";
+  contentEl.style.display = "none";
+
+  try {
+    const res = await fetch(API_BASE + "/forecast/category", { cache: "no-store" });
+    if (!res.ok) throw new Error("Server responded " + res.status);
+    const data = await res.json();
+    render(data);
+    statusEl.style.display = "none";
+    contentEl.style.display = "block";
+  } catch (err) {
+    statusEl.className = "status error";
+    statusEl.textContent = "⚠️ ডাটা আনতে সমস্যা হয়েছে: " + err.message + " — কিছুক্ষণ পর আবার চেষ্টা করুন (সার্ভার ঘুম থেকে উঠতে সময় নিতে পারে)।";
+  }
+}
+
+function render(data) {
+  const grid = document.getElementById("grid");
+  grid.innerHTML = "";
+
+  // total card: sum of latest actual month across categories
+  let totalLatest = 0;
+  Object.values(data).forEach(cat => {
+    const last = cat.actual[cat.actual.length - 1];
+    if (last) totalLatest += last.revenue;
+  });
+  document.getElementById("totalValue").textContent = fmtTaka(totalLatest);
+
+  Object.entries(data).forEach(([category, series]) => {
+    const card = document.createElement("div");
+    card.className = "card";
+
+    const actual = series.actual;
+    const forecast = series.forecast;
+    const lastActual = actual[actual.length - 1]?.revenue || 0;
+    const firstForecast = forecast[0]?.revenue || 0;
+    const pctChange = lastActual ? ((firstForecast - lastActual) / lastActual * 100) : 0;
+    const trendClass = pctChange >= 0 ? "up" : "down";
+    const trendArrow = pctChange >= 0 ? "▲" : "▼";
+    const color = COLORS[category] || "#888";
+
+    card.innerHTML = `
+      <h2><span class="dot" style="background:${color}"></span> ${category}</h2>
+      <div class="sub">মাসিক বিক্রি ও সামনের ৩ মাসের পূর্বাভাস</div>
+      <div class="kpi-row">
+        <div class="kpi">
+          <div class="label">সর্বশেষ মাস</div>
+          <div class="value">${fmtTaka(lastActual)}</div>
+        </div>
+        <div class="kpi">
+          <div class="label">পরের মাসের পূর্বাভাস</div>
+          <div class="value ${trendClass}">${fmtTaka(firstForecast)} ${trendArrow}</div>
+        </div>
+      </div>
+      <canvas id="chart-${category}"></canvas>
+    `;
+    grid.appendChild(card);
+
+    const labels = [...actual.map(p => fmtMonth(p.date)), ...forecast.map(p => fmtMonth(p.date))];
+    const actualData = [...actual.map(p => p.revenue), ...Array(forecast.length).fill(null)];
+    const forecastData = [...Array(actual.length - 1).fill(null), actual[actual.length-1].revenue, ...forecast.map(p => p.revenue)];
+
+    const ctx = document.getElementById("chart-" + category).getContext("2d");
+    if (charts[category]) charts[category].destroy();
+    charts[category] = new Chart(ctx, {
+      type: "line",
+      data: {
+        labels,
+        datasets: [
+          {
+            label: "আসল বিক্রি",
+            data: actualData,
+            borderColor: color,
+            backgroundColor: color + "22",
+            fill: true,
+            tension: 0.3,
+            pointRadius: 2,
+          },
+          {
+            label: "পূর্বাভাস",
+            data: forecastData,
+            borderColor: color,
+            borderDash: [6, 4],
+            backgroundColor: "transparent",
+            tension: 0.3,
+            pointRadius: 2,
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { labels: { font: { size: 11 } } },
+          tooltip: {
+            callbacks: {
+              label: (ctx) => ctx.dataset.label + ": " + fmtTaka(ctx.parsed.y)
+            }
+          }
+        },
+        scales: {
+          x: { ticks: { font: { size: 10 } } },
+          y: { ticks: { font: { size: 10 }, callback: (v) => "৳" + (v/1000) + "k" } }
+        }
+      }
+    });
+  });
+}
+
+loadAll();
+</script>
+</body>
+</html>
