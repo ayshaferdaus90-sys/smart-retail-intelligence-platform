@@ -41,8 +41,13 @@ Python-based sales forecasting model, and a deployed REST API.
    Holt-Winters logic from Layer 3 behind a small REST API, so the
    forecast can be called over the internet instead of run manually.
    - `GET /health` — liveness check
-   - `GET /forecast` — combined monthly + weekly actual/forecast data
-   - `GET /forecast/monthly`, `GET /forecast/weekly` — individual series
+   - `GET /forecast` — combined monthly + weekly + per-category data
+   - `GET /forecast/monthly`, `GET /forecast/weekly` — total revenue series
+   - `GET /forecast/category` — monthly actual + next-3-month forecast
+     **per product category** (Electronics, Groceries, Clothing, Home,
+     Stationery), for stock/inventory-style questions that a single
+     total-revenue number can't answer (e.g. "which category needs more
+     stock next month")
    - Reads its database connection from a `DATABASE_URL` environment
      variable (not hardcoded), so the same code runs locally against the
      local PostgreSQL database and in the cloud against a hosted

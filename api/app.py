@@ -14,7 +14,8 @@ Endpoints:
   GET /health              -> {"status": "ok"}
   GET /forecast/monthly    -> next 6 months, actual + forecast + 95% CI
   GET /forecast/weekly     -> next 8 weeks, actual + forecast
-  GET /forecast            -> both, combined
+  GET /forecast/category   -> next 3 months, actual + forecast, PER product category
+  GET /forecast            -> all of the above, combined
 
 Run locally:
   export DATABASE_URL="postgresql://user:pass@host:5432/dbname"
@@ -41,6 +42,7 @@ DATABASE_URL = os.environ.get(
 
 HORIZON_MONTHS = 6
 HORIZON_WEEKS = 8
+HORIZON_CATEGORY_MONTHS = 3  # shorter horizon: each category has ~1/5 the data of the total
 CACHE_SECONDS = 15 * 60  # recompute at most every 15 minutes
 
 app = FastAPI(
@@ -89,6 +91,76 @@ def _weekly_series(daily: pd.Series) -> pd.Series:
     weekly_full = daily.resample("W-MON").sum()
     last_week_day_count = daily.resample("W-MON").count().iloc[-1]
     return weekly_full.iloc[:-1] if last_week_day_count < 7 else weekly_full
+
+
+def _load_daily_revenue_by_category() -> pd.DataFrame:
+    """Same revenue calculation as _load_daily_revenue, but broken down by
+    product category (joins in the products table). Used for stock/inventory
+    style questions ("which category needs more stock next month"), as
+    opposed to the single overall revenue number used for the main
+    monthly/weekly forecast."""
+    engine = create_engine(DATABASE_URL)
+    query = """
+        SELECT o.order_date, oi.quantity, oi.unit_price, p.category
+        FROM orders o
+        JOIN order_items oi ON oi.order_id = o.order_id
+        JOIN products p ON p.product_id = oi.product_id
+    """
+    try:
+        merged = pd.read_sql(query, engine, parse_dates=["order_date"])
+    except Exception as exc:  # noqa: BLE001
+        raise HTTPException(status_code=503, detail=f"Database unavailable: {exc}") from exc
+
+    merged["revenue"] = merged["quantity"] * merged["unit_price"]
+    return merged
+
+
+def _category_forecasts() -> dict:
+    merged = _load_daily_revenue_by_category()
+    full_idx = pd.date_range(merged["order_date"].min(), merged["order_date"].max(), freq="D")
+
+    out = {}
+    for category, group in merged.groupby("category"):
+        daily = group.groupby("order_date")["revenue"].sum().sort_index()
+        daily = daily.reindex(full_idx, fill_value=0.0)
+
+        monthly_full = daily.resample("MS").sum()
+        last_month_start = daily.index.max().replace(day=1)
+        if daily.index.max() < (last_month_start + pd.offsets.MonthEnd(0)):
+            monthly = monthly_full.iloc[:-1]
+        else:
+            monthly = monthly_full
+
+        try:
+            model = ExponentialSmoothing(
+                monthly, trend="add", seasonal="add", seasonal_periods=12,
+                initialization_method="estimated",
+            ).fit(optimized=True)
+        except Exception:  # noqa: BLE001
+            # Falls back to a trend-only fit if a category's series is too
+            # thin/flat for a seasonal fit (e.g. not enough variation).
+            model = ExponentialSmoothing(
+                monthly, trend="add", seasonal=None,
+                initialization_method="estimated",
+            ).fit(optimized=True)
+
+        fc = model.forecast(HORIZON_CATEGORY_MONTHS)
+        fc.index = pd.date_range(
+            monthly.index[-1] + pd.offsets.MonthBegin(1),
+            periods=HORIZON_CATEGORY_MONTHS, freq="MS"
+        )
+
+        out[category] = {
+            "actual": [
+                {"date": d.strftime("%Y-%m-%d"), "revenue": round(float(v), 2)}
+                for d, v in monthly.items()
+            ],
+            "forecast": [
+                {"date": d.strftime("%Y-%m-%d"), "revenue": round(float(v), 2)}
+                for d, v in fc.items()
+            ],
+        }
+    return out
 
 
 def _compute_forecasts() -> dict:
@@ -145,6 +217,7 @@ def _compute_forecasts() -> dict:
                 for d, v in weekly_forecast.items()
             ],
         },
+        "category": _category_forecasts(),
     }
 
 
@@ -186,3 +259,11 @@ def forecast_monthly():
 @app.get("/forecast/weekly")
 def forecast_weekly():
     return _cache.get()["weekly"]
+
+
+@app.get("/forecast/category")
+def forecast_category():
+    """Monthly actual + next-3-month forecast, broken down per product
+    category — answers "which category needs more stock next month",
+    unlike /forecast/monthly which only gives a single total-revenue number."""
+    return _cache.get()["category"]
