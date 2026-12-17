@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Smart Retail Intelligence Platform — বিক্রি ও পূর্বাভাস</title>
+<title>Smart Retail Intelligence Platform — Sales & Forecast</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
 <style>
   :root {
@@ -19,7 +19,7 @@
   * { box-sizing: border-box; }
   body {
     margin: 0;
-    font-family: "Noto Sans Bengali", "Hind Siliguri", system-ui, -apple-system, sans-serif;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     background: var(--bg);
     color: var(--ink);
     padding: 24px;
@@ -178,63 +178,65 @@
 <body>
 <div class="wrap">
   <header>
-    <h1>🧵 বিক্রি ও পূর্বাভাস ড্যাশবোর্ড</h1>
-    <p>লাইভ ডাটা — Smart Retail Intelligence Platform API থেকে সরাসরি</p>
+    <h1>📊 Sales & Forecast Dashboard</h1>
+    <p>Live data — straight from the Smart Retail Intelligence Platform API</p>
   </header>
 
   <div class="add-sale-card">
-    <h2>🧾 নতুন বিক্রি যোগ করুন</h2>
-    <div class="sub">বিক্রি হওয়ার সাথে সাথেই এখানে লিখুন — সরাসরি ডাটাবেসে যোগ হয়ে যাবে, কাউকে ফাইল পাঠাতে হবে না।</div>
+    <h2>🧾 Add New Sale</h2>
+    <div class="sub">Log a sale as soon as it happens — it's written straight to the database, no files needed.</div>
     <div class="form-row">
       <div class="form-field">
-        <label>প্রোডাক্ট</label>
-        <select id="saleProduct"><option value="">লোড হচ্ছে...</option></select>
+        <label>Product</label>
+        <select id="saleProduct"><option value="">Loading...</option></select>
       </div>
       <div class="form-field">
-        <label>পরিমাণ</label>
+        <label>Quantity</label>
         <input type="number" id="saleQty" value="1" min="1" max="100">
       </div>
       <div class="form-field">
-        <label>তারিখ</label>
+        <label>Date</label>
         <input type="date" id="saleDate">
       </div>
-      <button class="submit-sale-btn" id="submitSaleBtn" onclick="submitSale()">যোগ করুন</button>
+      <button class="submit-sale-btn" id="submitSaleBtn" onclick="submitSale()">Add Sale</button>
     </div>
     <div id="saleMsg" class="sale-msg"></div>
   </div>
 
-  <button class="refresh-btn" onclick="loadAll()">🔄 রিফ্রেশ করুন</button>
+  <button class="refresh-btn" onclick="loadAll()">🔄 Refresh</button>
 
-  <div id="status" class="status">ডাটা লোড হচ্ছে... (প্রথমবার ৩০-৬০ সেকেন্ড লাগতে পারে, সার্ভার জেগে উঠছে)</div>
+  <div id="status" class="status">Loading data... (first load can take 30-60s while the server wakes up)</div>
   <div id="content" style="display:none;">
     <div id="totalCard" class="total-card">
-      <div class="label">এই মাসের মোট বিক্রি (সব মিলিয়ে)</div>
+      <div class="label">Total Revenue This Month (All Categories)</div>
       <div class="value" id="totalValue">—</div>
     </div>
     <div class="grid" id="grid"></div>
   </div>
 
   <footer>
-    ডাটা সোর্স: <code>smart-retail-forecast-api.onrender.com</code> (Holt-Winters মডেল, Supabase ক্লাউড ডাটাবেস) ·
-    পূর্বাভাস শুধু অনুমান, নিশ্চিত সংখ্যা না।
+    Data source: <code>smart-retail-forecast-api.onrender.com</code> (Holt-Winters model, Supabase cloud database) ·
+    Forecasts are estimates only, not guarantees.
   </footer>
 </div>
 
 <script>
 const API_BASE = "https://smart-retail-forecast-api.onrender.com";
 const COLORS = {
-  "Pakistani Dress": "#b5486f",
-  "Saree": "#d99a3f",
-  "Shoes": "#4f8a6d"
+  "Clothing": "#b5486f",
+  "Electronics": "#d99a3f",
+  "Groceries": "#4f8a6d",
+  "Home": "#6a7fd6",
+  "Stationery": "#c9953f"
 };
-const bnMonths = ["জান","ফেব্রু","মার্চ","এপ্রিল","মে","জুন","জুলাই","আগস্ট","সেপ্টে","অক্টো","নভে","ডিসে"];
+const monthNames = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 
 function fmtMonth(dateStr) {
   const d = new Date(dateStr);
-  return bnMonths[d.getMonth()] + " '" + String(d.getFullYear()).slice(2);
+  return monthNames[d.getMonth()] + " '" + String(d.getFullYear()).slice(2);
 }
-function fmtTaka(n) {
-  return "৳" + Math.round(n).toLocaleString("en-US");
+function fmtMoney(n) {
+  return "€" + Math.round(n).toLocaleString("en-US");
 }
 
 const charts = {};
@@ -244,7 +246,7 @@ async function loadAll() {
   const contentEl = document.getElementById("content");
   statusEl.style.display = "block";
   statusEl.className = "status";
-  statusEl.textContent = "ডাটা লোড হচ্ছে... (প্রথমবার ৩০-৬০ সেকেন্ড লাগতে পারে, সার্ভার জেগে উঠছে)";
+  statusEl.textContent = "Loading data... (first load can take 30-60s while the server wakes up)";
   contentEl.style.display = "none";
 
   try {
@@ -256,7 +258,7 @@ async function loadAll() {
     contentEl.style.display = "block";
   } catch (err) {
     statusEl.className = "status error";
-    statusEl.textContent = "⚠️ ডাটা আনতে সমস্যা হয়েছে: " + err.message + " — কিছুক্ষণ পর আবার চেষ্টা করুন (সার্ভার ঘুম থেকে উঠতে সময় নিতে পারে)।";
+    statusEl.textContent = "⚠️ Couldn't load data: " + err.message + " — please try again in a moment (the server may still be waking up).";
   }
 }
 
@@ -270,7 +272,7 @@ function render(data) {
     const last = cat.actual[cat.actual.length - 1];
     if (last) totalLatest += last.revenue;
   });
-  document.getElementById("totalValue").textContent = fmtTaka(totalLatest);
+  document.getElementById("totalValue").textContent = fmtMoney(totalLatest);
 
   Object.entries(data).forEach(([category, series]) => {
     const card = document.createElement("div");
@@ -287,15 +289,15 @@ function render(data) {
 
     card.innerHTML = `
       <h2><span class="dot" style="background:${color}"></span> ${category}</h2>
-      <div class="sub">মাসিক বিক্রি ও সামনের ৩ মাসের পূর্বাভাস</div>
+      <div class="sub">Monthly revenue & next 3-month forecast</div>
       <div class="kpi-row">
         <div class="kpi">
-          <div class="label">সর্বশেষ মাস</div>
-          <div class="value">${fmtTaka(lastActual)}</div>
+          <div class="label">Latest Month</div>
+          <div class="value">${fmtMoney(lastActual)}</div>
         </div>
         <div class="kpi">
-          <div class="label">পরের মাসের পূর্বাভাস</div>
-          <div class="value ${trendClass}">${fmtTaka(firstForecast)} ${trendArrow}</div>
+          <div class="label">Next Month Forecast</div>
+          <div class="value ${trendClass}">${fmtMoney(firstForecast)} ${trendArrow}</div>
         </div>
       </div>
       <canvas id="chart-${category}"></canvas>
@@ -314,7 +316,7 @@ function render(data) {
         labels,
         datasets: [
           {
-            label: "আসল বিক্রি",
+            label: "Actual",
             data: actualData,
             borderColor: color,
             backgroundColor: color + "22",
@@ -323,7 +325,7 @@ function render(data) {
             pointRadius: 2,
           },
           {
-            label: "পূর্বাভাস",
+            label: "Forecast",
             data: forecastData,
             borderColor: color,
             borderDash: [6, 4],
@@ -340,13 +342,13 @@ function render(data) {
           legend: { labels: { font: { size: 11 } } },
           tooltip: {
             callbacks: {
-              label: (ctx) => ctx.dataset.label + ": " + fmtTaka(ctx.parsed.y)
+              label: (ctx) => ctx.dataset.label + ": " + fmtMoney(ctx.parsed.y)
             }
           }
         },
         scales: {
           x: { ticks: { font: { size: 10 } } },
-          y: { ticks: { font: { size: 10 }, callback: (v) => "৳" + (v/1000) + "k" } }
+          y: { ticks: { font: { size: 10 }, callback: (v) => "€" + (v/1000) + "k" } }
         }
       }
     });
@@ -359,10 +361,10 @@ async function loadProducts() {
     const res = await fetch(API_BASE + "/products", { cache: "no-store" });
     const list = await res.json();
     sel.innerHTML = list.map(p =>
-      `<option value="${p.product_id}">${p.category} — ${p.product_name} (৳${Math.round(p.unit_price)})</option>`
+      `<option value="${p.product_id}">${p.category} — ${p.product_name} (€${Math.round(p.unit_price)})</option>`
     ).join("");
   } catch (err) {
-    sel.innerHTML = `<option value="">প্রোডাক্ট লোড করা যায়নি</option>`;
+    sel.innerHTML = `<option value="">Could not load products</option>`;
   }
 }
 
@@ -375,12 +377,12 @@ async function submitSale() {
 
   if (!productId) {
     msg.className = "sale-msg err";
-    msg.textContent = "প্রোডাক্ট বাছাই করুন।";
+    msg.textContent = "Please select a product.";
     return;
   }
 
   btn.disabled = true;
-  btn.textContent = "যোগ হচ্ছে...";
+  btn.textContent = "Adding...";
   msg.className = "sale-msg";
   msg.style.display = "none";
 
@@ -400,16 +402,16 @@ async function submitSale() {
     }
     const result = await res.json();
     msg.className = "sale-msg ok";
-    msg.textContent = `✅ যোগ হয়ে গেছে: ${result.product_name} × ${result.quantity} = ৳${result.total} (অর্ডার #${result.order_id})`;
+    msg.textContent = `✅ Added: ${result.product_name} × ${result.quantity} = €${result.total} (Order #${result.order_id})`;
     document.getElementById("saleQty").value = 1;
     // forecast cache was invalidated server-side; refresh charts to reflect it
     loadAll();
   } catch (err) {
     msg.className = "sale-msg err";
-    msg.textContent = "⚠️ যোগ করা যায়নি: " + err.message;
+    msg.textContent = "⚠️ Could not add sale: " + err.message;
   } finally {
     btn.disabled = false;
-    btn.textContent = "যোগ করুন";
+    btn.textContent = "Add Sale";
   }
 }
 
