@@ -1,0 +1,26 @@
+product_id,product_name,category,unit_price
+1,Wireless Mouse,Electronics,78.94
+2,Bluetooth Speaker,Electronics,31.09
+3,USB-C Cable,Electronics,38.48
+4,Laptop Stand,Electronics,62.74
+5,Webcam,Electronics,84.61
+6,Sugar (1kg),Groceries,38.33
+7,Rice (5kg),Groceries,72.99
+8,Olive Oil (1L),Groceries,107.64
+9,Coffee Beans (500g),Groceries,68.88
+10,Tea Bags (100pk),Groceries,5.53
+11,Cotton T-Shirt,Clothing,46.25
+12,Denim Jeans,Clothing,62.45
+13,Winter Jacket,Clothing,38.77
+14,Running Shoes,Clothing,100.6
+15,Wool Socks,Clothing,57.25
+16,Table Lamp,Home,84.36
+17,Throw Pillow,Home,53.53
+18,Kitchen Knife Set,Home,149.5
+19,Bath Towel,Home,83.91
+20,Scented Candle,Home,54.72
+21,Notebook A5,Stationery,69.7
+22,Gel Pen Set,Stationery,48.07
+23,Sticky Notes,Stationery,36.89
+24,Desk Organizer,Stationery,109.03
+25,Highlighter Pack,Stationery,49.39

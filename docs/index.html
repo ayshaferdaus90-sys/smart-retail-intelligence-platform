@@ -117,6 +117,62 @@
   }
   .total-card .label { opacity: 0.85; font-size: 13px; }
   .total-card .value { font-size: 30px; font-weight: 700; margin-top: 4px; }
+
+  .add-sale-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  .add-sale-card h2 { margin: 0 0 4px; font-size: 18px; }
+  .add-sale-card .sub { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
+  .form-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 10px;
+    align-items: end;
+  }
+  @media (max-width: 700px) {
+    .form-row { grid-template-columns: 1fr 1fr; }
+  }
+  .form-field label {
+    display: block;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  .form-field select, .form-field input {
+    width: 100%;
+    padding: 9px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    font-family: inherit;
+    font-size: 14px;
+    background: #fff;
+  }
+  .submit-sale-btn {
+    background: var(--accent3);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+  }
+  .submit-sale-btn:hover { opacity: 0.9; }
+  .submit-sale-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+  .sale-msg {
+    margin-top: 10px;
+    font-size: 13.5px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    display: none;
+  }
+  .sale-msg.ok { background: #e8f5ec; color: #2f7a4f; display: block; }
+  .sale-msg.err { background: #fbe9e9; color: #b33; display: block; }
 </style>
 </head>
 <body>
@@ -125,6 +181,27 @@
     <h1>🧵 আয়শার দোকান — বিক্রি ও পূর্বাভাস</h1>
     <p>লাইভ ডাটা — Smart Retail Intelligence Platform API থেকে সরাসরি</p>
   </header>
+
+  <div class="add-sale-card">
+    <h2>🧾 নতুন বিক্রি যোগ করুন</h2>
+    <div class="sub">বিক্রি হওয়ার সাথে সাথেই এখানে লিখুন — সরাসরি ডাটাবেসে যোগ হয়ে যাবে, কাউকে ফাইল পাঠাতে হবে না।</div>
+    <div class="form-row">
+      <div class="form-field">
+        <label>প্রোডাক্ট</label>
+        <select id="saleProduct"><option value="">লোড হচ্ছে...</option></select>
+      </div>
+      <div class="form-field">
+        <label>পরিমাণ</label>
+        <input type="number" id="saleQty" value="1" min="1" max="100">
+      </div>
+      <div class="form-field">
+        <label>তারিখ</label>
+        <input type="date" id="saleDate">
+      </div>
+      <button class="submit-sale-btn" id="submitSaleBtn" onclick="submitSale()">যোগ করুন</button>
+    </div>
+    <div id="saleMsg" class="sale-msg"></div>
+  </div>
 
   <button class="refresh-btn" onclick="loadAll()">🔄 রিফ্রেশ করুন</button>
 
@@ -276,6 +353,68 @@ function render(data) {
   });
 }
 
+async function loadProducts() {
+  const sel = document.getElementById("saleProduct");
+  try {
+    const res = await fetch(API_BASE + "/products", { cache: "no-store" });
+    const list = await res.json();
+    sel.innerHTML = list.map(p =>
+      `<option value="${p.product_id}">${p.category} — ${p.product_name} (৳${Math.round(p.unit_price)})</option>`
+    ).join("");
+  } catch (err) {
+    sel.innerHTML = `<option value="">প্রোডাক্ট লোড করা যায়নি</option>`;
+  }
+}
+
+async function submitSale() {
+  const btn = document.getElementById("submitSaleBtn");
+  const msg = document.getElementById("saleMsg");
+  const productId = document.getElementById("saleProduct").value;
+  const qty = parseInt(document.getElementById("saleQty").value, 10) || 1;
+  const dateVal = document.getElementById("saleDate").value;
+
+  if (!productId) {
+    msg.className = "sale-msg err";
+    msg.textContent = "প্রোডাক্ট বাছাই করুন।";
+    return;
+  }
+
+  btn.disabled = true;
+  btn.textContent = "যোগ হচ্ছে...";
+  msg.className = "sale-msg";
+  msg.style.display = "none";
+
+  try {
+    const res = await fetch(API_BASE + "/sale", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        product_id: parseInt(productId, 10),
+        quantity: qty,
+        order_date: dateVal || null,
+      }),
+    });
+    if (!res.ok) {
+      const errBody = await res.json().catch(() => ({}));
+      throw new Error(errBody.detail || ("Server responded " + res.status));
+    }
+    const result = await res.json();
+    msg.className = "sale-msg ok";
+    msg.textContent = `✅ যোগ হয়ে গেছে: ${result.product_name} × ${result.quantity} = ৳${result.total} (অর্ডার #${result.order_id})`;
+    document.getElementById("saleQty").value = 1;
+    // forecast cache was invalidated server-side; refresh charts to reflect it
+    loadAll();
+  } catch (err) {
+    msg.className = "sale-msg err";
+    msg.textContent = "⚠️ যোগ করা যায়নি: " + err.message;
+  } finally {
+    btn.disabled = false;
+    btn.textContent = "যোগ করুন";
+  }
+}
+
+document.getElementById("saleDate").valueAsDate = new Date();
+loadProducts();
 loadAll();
 </script>
 </body>

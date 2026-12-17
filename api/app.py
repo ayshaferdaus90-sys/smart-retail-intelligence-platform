@@ -11,11 +11,17 @@ locally and on a cloud host (Render/Railway) pointed at a cloud database
 (Supabase/Neon).
 
 Endpoints:
-  GET /health              -> {"status": "ok"}
-  GET /forecast/monthly    -> next 6 months, actual + forecast + 95% CI
-  GET /forecast/weekly     -> next 8 weeks, actual + forecast
-  GET /forecast/category   -> next 3 months, actual + forecast, PER product category
-  GET /forecast            -> all of the above, combined
+  GET  /health              -> {"status": "ok"}
+  GET  /forecast/monthly    -> next 6 months, actual + forecast + 95% CI
+  GET  /forecast/weekly     -> next 8 weeks, actual + forecast
+  GET  /forecast/category   -> next 3 months, actual + forecast, PER product category
+  GET  /forecast            -> all of the above, combined
+  GET  /products            -> list of products (id, name, category, unit_price)
+                               for building an "add a sale" form
+  POST /sale                -> record a new real-world sale (one product,
+                               a quantity, a date) directly into the database,
+                               no developer/CSV/migration step involved.
+                               Immediately invalidates the forecast cache.
 
 Run locally:
   export DATABASE_URL="postgresql://user:pass@host:5432/dbname"
@@ -30,7 +36,8 @@ import numpy as np
 import pandas as pd
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from sqlalchemy import create_engine
+from pydantic import BaseModel, Field
+from sqlalchemy import create_engine, text
 from statsmodels.tsa.holtwinters import ExponentialSmoothing
 
 warnings.filterwarnings("ignore")
@@ -54,7 +61,7 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
-    allow_methods=["GET"],
+    allow_methods=["GET", "POST"],
     allow_headers=["*"],
 )
 
@@ -237,6 +244,13 @@ class _TimedCache:
             self._computed_at = now
         return self._value
 
+    def invalidate(self):
+        """Force the next /forecast* call to recompute, e.g. right after a
+        new sale is recorded, so the dashboard reflects it immediately
+        instead of waiting up to CACHE_SECONDS."""
+        self._value = None
+        self._computed_at = None
+
 
 _cache = _TimedCache(CACHE_SECONDS)
 
@@ -267,3 +281,112 @@ def forecast_category():
     category — answers "which category needs more stock next month",
     unlike /forecast/monthly which only gives a single total-revenue number."""
     return _cache.get()["category"]
+
+
+@app.get("/products")
+def products():
+    """List of products (id, name, category, unit_price), for populating a
+    dropdown in an "add a sale" form — so a shop owner records a real sale
+    by picking from this list, no CSV/migration step involved."""
+    try:
+        engine = create_engine(DATABASE_URL)
+        with engine.connect() as conn:
+            rows = conn.execute(text(
+                "SELECT product_id, product_name, category, unit_price "
+                "FROM products ORDER BY category, product_name"
+            )).mappings().all()
+    except Exception as exc:  # noqa: BLE001
+        raise HTTPException(status_code=503, detail=f"Database unavailable: {exc}") from exc
+    return [dict(r) for r in rows]
+
+
+class SaleIn(BaseModel):
+    product_id: int = Field(..., description="product_id from GET /products")
+    quantity: int = Field(..., ge=1, le=100)
+    order_date: str | None = Field(
+        None, description="YYYY-MM-DD; defaults to today if omitted"
+    )
+    customer_name: str | None = Field(
+        None, description="Optional walk-in customer name; a generic "
+        "'Walk-in Customer' row is used/created if omitted"
+    )
+    payment_method: str = Field("Cash on Delivery")
+
+
+@app.post("/sale")
+def record_sale(sale: SaleIn):
+    """Record one real-world sale directly into the database: looks up the
+    product's current price, creates a new order + order_item row, and
+    invalidates the forecast cache so the next /forecast* call (and the
+    dashboard) reflects it immediately. This is what a shop owner's "add a
+    sale" form on the dashboard calls — no developer, CSV or migration
+    script involved."""
+    order_date = sale.order_date or datetime.utcnow().strftime("%Y-%m-%d")
+
+    try:
+        engine = create_engine(DATABASE_URL)
+        with engine.begin() as conn:
+            product_row = conn.execute(
+                text("SELECT unit_price, category, product_name FROM products WHERE product_id = :pid"),
+                {"pid": sale.product_id},
+            ).mappings().first()
+            if product_row is None:
+                raise HTTPException(status_code=404, detail="Unknown product_id")
+            unit_price = float(product_row["unit_price"])
+
+            # Reuse a generic walk-in customer row (create once) unless a
+            # name is given, so every sale doesn't need a real customer record.
+            customer_label = sale.customer_name or "Walk-in Customer"
+            customer_row = conn.execute(
+                text("SELECT customer_id FROM customers WHERE customer_name = :name LIMIT 1"),
+                {"name": customer_label},
+            ).first()
+            if customer_row:
+                customer_id = customer_row[0]
+            else:
+                next_cust_id = conn.execute(text("SELECT COALESCE(MAX(customer_id), 0) + 1 FROM customers")).scalar()
+                conn.execute(
+                    text(
+                        "INSERT INTO customers (customer_id, customer_name, city, segment, join_date) "
+                        "VALUES (:id, :name, :city, :segment, :jd)"
+                    ),
+                    {"id": next_cust_id, "name": customer_label, "city": "Unknown",
+                     "segment": "New", "jd": order_date},
+                )
+                customer_id = next_cust_id
+
+            next_order_id = conn.execute(text("SELECT COALESCE(MAX(order_id), 0) + 1 FROM orders")).scalar()
+            conn.execute(
+                text(
+                    "INSERT INTO orders (order_id, customer_id, order_date, payment_method) "
+                    "VALUES (:id, :cid, :od, :pm)"
+                ),
+                {"id": next_order_id, "cid": customer_id, "od": order_date, "pm": sale.payment_method},
+            )
+
+            next_item_id = conn.execute(text("SELECT COALESCE(MAX(order_item_id), 0) + 1 FROM order_items")).scalar()
+            conn.execute(
+                text(
+                    "INSERT INTO order_items (order_item_id, order_id, product_id, quantity, unit_price) "
+                    "VALUES (:id, :oid, :pid, :qty, :price)"
+                ),
+                {"id": next_item_id, "oid": next_order_id, "pid": sale.product_id,
+                 "qty": sale.quantity, "price": unit_price},
+            )
+    except HTTPException:
+        raise
+    except Exception as exc:  # noqa: BLE001
+        raise HTTPException(status_code=503, detail=f"Could not record sale: {exc}") from exc
+
+    _cache.invalidate()
+
+    return {
+        "status": "recorded",
+        "order_id": next_order_id,
+        "product_name": product_row["product_name"],
+        "category": product_row["category"],
+        "quantity": sale.quantity,
+        "unit_price": unit_price,
+        "total": round(unit_price * sale.quantity, 2),
+        "order_date": order_date,
+    }

@@ -1,0 +1,2815 @@
+order_id,customer_id,order_date,payment_method
+1,95,2024-12-11,PayPal
+2,269,2024-12-11,Bank Transfer
+3,117,2024-12-11,Bank Transfer
+4,141,2024-12-11,Credit Card
+5,65,2024-12-11,Cash on Delivery
+6,146,2024-12-11,Cash on Delivery
+7,28,2024-12-13,PayPal
+8,61,2024-12-13,Cash on Delivery
+9,227,2024-12-13,Bank Transfer
+10,136,2024-12-13,Credit Card
+11,81,2024-12-13,Credit Card
+12,145,2024-12-14,Cash on Delivery
+13,136,2024-12-14,PayPal
+14,31,2024-12-14,PayPal
+15,240,2024-12-14,Bank Transfer
+16,222,2024-12-14,Bank Transfer
+17,138,2024-12-14,Credit Card
+18,93,2024-12-14,Cash on Delivery
+19,148,2024-12-15,Cash on Delivery
+20,162,2024-12-15,Bank Transfer
+21,237,2024-12-15,Cash on Delivery
+22,186,2024-12-15,Cash on Delivery
+23,249,2024-12-16,Credit Card
+24,123,2024-12-16,PayPal
+25,237,2024-12-16,Credit Card
+26,140,2024-12-16,Cash on Delivery
+27,261,2024-12-16,PayPal
+28,175,2024-12-16,Bank Transfer
+29,297,2024-12-16,Cash on Delivery
+30,171,2024-12-16,Cash on Delivery
+31,23,2024-12-16,Bank Transfer
+32,258,2024-12-16,Bank Transfer
+33,74,2024-12-17,Cash on Delivery
+34,204,2024-12-17,Credit Card
+35,19,2024-12-18,Credit Card
+36,47,2024-12-18,Cash on Delivery
+37,228,2024-12-18,PayPal
+38,192,2024-12-18,Cash on Delivery
+39,93,2024-12-18,PayPal
+40,299,2024-12-19,PayPal
+41,131,2024-12-19,Credit Card
+42,154,2024-12-19,Cash on Delivery
+43,122,2024-12-19,Cash on Delivery
+44,141,2024-12-20,Credit Card
+45,147,2024-12-20,PayPal
+46,21,2024-12-21,Bank Transfer
+47,213,2024-12-22,PayPal
+48,85,2024-12-23,Bank Transfer
+49,204,2024-12-23,Bank Transfer
+50,136,2024-12-23,Credit Card
+51,120,2024-12-24,Cash on Delivery
+52,168,2024-12-24,PayPal
+53,155,2024-12-24,Cash on Delivery
+54,20,2024-12-24,Bank Transfer
+55,215,2024-12-24,PayPal
+56,112,2024-12-24,Cash on Delivery
+57,63,2024-12-25,Cash on Delivery
+58,11,2024-12-25,Credit Card
+59,107,2024-12-25,PayPal
+60,2,2024-12-25,Bank Transfer
+61,57,2024-12-26,Credit Card
+62,166,2024-12-26,Credit Card
+63,270,2024-12-26,Credit Card
+64,186,2024-12-26,Credit Card
+65,32,2024-12-26,Cash on Delivery
+66,76,2024-12-26,Credit Card
+67,167,2024-12-26,Cash on Delivery
+68,283,2024-12-27,PayPal
+69,161,2024-12-27,Cash on Delivery
+70,47,2024-12-27,Credit Card
+71,191,2024-12-27,PayPal
+72,288,2024-12-27,Bank Transfer
+73,217,2024-12-27,Credit Card
+74,109,2024-12-27,PayPal
+75,116,2024-12-27,Cash on Delivery
+76,15,2024-12-27,PayPal
+77,93,2024-12-28,PayPal
+78,193,2024-12-28,Cash on Delivery
+79,26,2024-12-29,Credit Card
+80,213,2024-12-29,Bank Transfer
+81,221,2024-12-29,Credit Card
+82,113,2024-12-29,Cash on Delivery
+83,155,2024-12-29,PayPal
+84,62,2024-12-29,Credit Card
+85,287,2024-12-29,Bank Transfer
+86,224,2024-12-30,Credit Card
+87,59,2024-12-30,Cash on Delivery
+88,236,2024-12-30,Bank Transfer
+89,125,2024-12-30,Cash on Delivery
+90,40,2024-12-30,Credit Card
+91,102,2024-12-31,PayPal
+92,253,2024-12-31,Cash on Delivery
+93,35,2024-12-31,Cash on Delivery
+94,159,2024-12-31,Cash on Delivery
+95,197,2024-12-31,Cash on Delivery
+96,97,2024-12-31,Bank Transfer
+97,89,2025-01-01,Credit Card
+98,268,2025-01-01,PayPal
+99,27,2025-01-01,Bank Transfer
+100,286,2025-01-01,Cash on Delivery
+101,180,2025-01-02,Bank Transfer
+102,66,2025-01-02,Credit Card
+103,99,2025-01-02,PayPal
+104,260,2025-01-02,Credit Card
+105,84,2025-01-02,PayPal
+106,187,2025-01-03,PayPal
+107,159,2025-01-03,Cash on Delivery
+108,237,2025-01-03,Bank Transfer
+109,247,2025-01-03,Bank Transfer
+110,83,2025-01-04,Bank Transfer
+111,213,2025-01-04,Credit Card
+112,164,2025-01-04,Credit Card
+113,230,2025-01-05,Credit Card
+114,111,2025-01-05,PayPal
+115,235,2025-01-07,Credit Card
+116,275,2025-01-07,Credit Card
+117,1,2025-01-07,Bank Transfer
+118,269,2025-01-07,Bank Transfer
+119,284,2025-01-09,Credit Card
+120,35,2025-01-09,Bank Transfer
+121,23,2025-01-10,Bank Transfer
+122,70,2025-01-10,Credit Card
+123,243,2025-01-10,Bank Transfer
+124,147,2025-01-11,Bank Transfer
+125,224,2025-01-12,Cash on Delivery
+126,43,2025-01-12,Cash on Delivery
+127,93,2025-01-13,Bank Transfer
+128,219,2025-01-13,PayPal
+129,30,2025-01-13,Credit Card
+130,225,2025-01-13,Credit Card
+131,197,2025-01-13,Credit Card
+132,228,2025-01-13,Credit Card
+133,59,2025-01-14,Credit Card
+134,61,2025-01-14,Bank Transfer
+135,103,2025-01-15,Credit Card
+136,45,2025-01-15,Bank Transfer
+137,90,2025-01-16,Bank Transfer
+138,253,2025-01-16,Credit Card
+139,45,2025-01-16,Credit Card
+140,210,2025-01-16,Credit Card
+141,239,2025-01-17,Bank Transfer
+142,258,2025-01-18,Credit Card
+143,156,2025-01-18,PayPal
+144,266,2025-01-18,Bank Transfer
+145,283,2025-01-19,Bank Transfer
+146,48,2025-01-19,PayPal
+147,22,2025-01-20,Credit Card
+148,136,2025-01-21,PayPal
+149,126,2025-01-21,Cash on Delivery
+150,213,2025-01-21,Cash on Delivery
+151,67,2025-01-21,Bank Transfer
+152,239,2025-01-21,Credit Card
+153,197,2025-01-21,Cash on Delivery
+154,264,2025-01-22,Cash on Delivery
+155,111,2025-01-22,Bank Transfer
+156,254,2025-01-22,Cash on Delivery
+157,188,2025-01-23,Cash on Delivery
+158,284,2025-01-23,Bank Transfer
+159,231,2025-01-23,Bank Transfer
+160,202,2025-01-23,Bank Transfer
+161,24,2025-01-24,Credit Card
+162,234,2025-01-25,PayPal
+163,202,2025-01-25,Bank Transfer
+164,9,2025-01-25,Bank Transfer
+165,297,2025-01-26,PayPal
+166,88,2025-01-26,Cash on Delivery
+167,57,2025-01-27,PayPal
+168,215,2025-01-27,PayPal
+169,245,2025-01-28,Cash on Delivery
+170,136,2025-01-29,Cash on Delivery
+171,116,2025-01-29,Bank Transfer
+172,141,2025-01-31,Bank Transfer
+173,177,2025-02-02,PayPal
+174,132,2025-02-02,Cash on Delivery
+175,140,2025-02-02,PayPal
+176,123,2025-02-02,PayPal
+177,116,2025-02-02,PayPal
+178,170,2025-02-02,Cash on Delivery
+179,81,2025-02-03,Cash on Delivery
+180,46,2025-02-03,PayPal
+181,91,2025-02-03,Credit Card
+182,55,2025-02-03,Bank Transfer
+183,259,2025-02-03,Cash on Delivery
+184,96,2025-02-04,Credit Card
+185,208,2025-02-04,Cash on Delivery
+186,245,2025-02-04,Bank Transfer
+187,169,2025-02-05,Bank Transfer
+188,121,2025-02-05,Credit Card
+189,82,2025-02-06,Cash on Delivery
+190,114,2025-02-06,PayPal
+191,192,2025-02-06,Cash on Delivery
+192,40,2025-02-08,Credit Card
+193,104,2025-02-08,PayPal
+194,106,2025-02-08,Cash on Delivery
+195,29,2025-02-08,Cash on Delivery
+196,158,2025-02-09,Credit Card
+197,177,2025-02-09,Credit Card
+198,17,2025-02-09,Bank Transfer
+199,194,2025-02-09,Cash on Delivery
+200,69,2025-02-10,Bank Transfer
+201,202,2025-02-10,PayPal
+202,238,2025-02-10,Cash on Delivery
+203,9,2025-02-11,PayPal
+204,229,2025-02-11,Credit Card
+205,120,2025-02-11,PayPal
+206,149,2025-02-12,PayPal
+207,267,2025-02-13,PayPal
+208,254,2025-02-13,Credit Card
+209,210,2025-02-13,PayPal
+210,116,2025-02-13,Bank Transfer
+211,214,2025-02-13,PayPal
+212,275,2025-02-13,PayPal
+213,38,2025-02-15,PayPal
+214,8,2025-02-15,PayPal
+215,105,2025-02-16,Cash on Delivery
+216,158,2025-02-18,Bank Transfer
+217,105,2025-02-18,Bank Transfer
+218,134,2025-02-18,Cash on Delivery
+219,173,2025-02-19,Bank Transfer
+220,280,2025-02-19,Cash on Delivery
+221,18,2025-02-19,Credit Card
+222,212,2025-02-19,PayPal
+223,112,2025-02-20,Cash on Delivery
+224,211,2025-02-21,Credit Card
+225,275,2025-02-21,Bank Transfer
+226,92,2025-02-21,Credit Card
+227,124,2025-02-21,PayPal
+228,236,2025-02-21,PayPal
+229,48,2025-02-22,Cash on Delivery
+230,223,2025-02-22,Bank Transfer
+231,118,2025-02-22,PayPal
+232,9,2025-02-23,PayPal
+233,154,2025-02-23,PayPal
+234,197,2025-02-23,PayPal
+235,28,2025-02-23,Credit Card
+236,16,2025-02-24,Bank Transfer
+237,195,2025-02-24,Credit Card
+238,195,2025-02-24,PayPal
+239,139,2025-02-24,Credit Card
+240,286,2025-02-24,Cash on Delivery
+241,182,2025-02-24,Credit Card
+242,125,2025-02-25,PayPal
+243,86,2025-02-25,Cash on Delivery
+244,127,2025-02-26,Cash on Delivery
+245,195,2025-02-27,Bank Transfer
+246,103,2025-02-27,Cash on Delivery
+247,125,2025-02-27,Bank Transfer
+248,93,2025-02-27,Credit Card
+249,156,2025-02-28,PayPal
+250,230,2025-02-28,Cash on Delivery
+251,44,2025-02-28,Credit Card
+252,205,2025-03-01,Bank Transfer
+253,295,2025-03-01,PayPal
+254,13,2025-03-01,Cash on Delivery
+255,44,2025-03-01,Credit Card
+256,106,2025-03-01,Cash on Delivery
+257,154,2025-03-01,Credit Card
+258,56,2025-03-01,PayPal
+259,170,2025-03-01,Cash on Delivery
+260,102,2025-03-01,Cash on Delivery
+261,53,2025-03-02,PayPal
+262,271,2025-03-02,Bank Transfer
+263,89,2025-03-02,Bank Transfer
+264,161,2025-03-02,Credit Card
+265,73,2025-03-02,Cash on Delivery
+266,89,2025-03-03,PayPal
+267,5,2025-03-03,Cash on Delivery
+268,254,2025-03-04,Cash on Delivery
+269,17,2025-03-05,Bank Transfer
+270,290,2025-03-05,Cash on Delivery
+271,138,2025-03-05,Bank Transfer
+272,280,2025-03-05,PayPal
+273,135,2025-03-06,Bank Transfer
+274,122,2025-03-06,PayPal
+275,106,2025-03-07,Credit Card
+276,150,2025-03-07,Bank Transfer
+277,142,2025-03-07,PayPal
+278,202,2025-03-07,Cash on Delivery
+279,193,2025-03-08,Cash on Delivery
+280,207,2025-03-08,Bank Transfer
+281,235,2025-03-08,Bank Transfer
+282,112,2025-03-08,Cash on Delivery
+283,173,2025-03-08,PayPal
+284,226,2025-03-09,Cash on Delivery
+285,68,2025-03-09,Bank Transfer
+286,43,2025-03-09,Bank Transfer
+287,220,2025-03-09,Credit Card
+288,245,2025-03-09,Credit Card
+289,5,2025-03-09,Credit Card
+290,118,2025-03-10,Cash on Delivery
+291,53,2025-03-10,Bank Transfer
+292,272,2025-03-10,Credit Card
+293,211,2025-03-10,Cash on Delivery
+294,197,2025-03-10,Bank Transfer
+295,146,2025-03-10,Credit Card
+296,123,2025-03-11,Cash on Delivery
+297,185,2025-03-11,Bank Transfer
+298,280,2025-03-11,PayPal
+299,21,2025-03-12,Credit Card
+300,43,2025-03-12,PayPal
+301,168,2025-03-12,Cash on Delivery
+302,123,2025-03-12,Credit Card
+303,90,2025-03-13,Credit Card
+304,6,2025-03-13,PayPal
+305,61,2025-03-13,Credit Card
+306,40,2025-03-14,Cash on Delivery
+307,131,2025-03-14,Credit Card
+308,2,2025-03-14,Credit Card
+309,77,2025-03-15,PayPal
+310,115,2025-03-15,Bank Transfer
+311,40,2025-03-16,Bank Transfer
+312,92,2025-03-16,PayPal
+313,239,2025-03-16,Bank Transfer
+314,103,2025-03-16,Bank Transfer
+315,101,2025-03-17,PayPal
+316,278,2025-03-17,Bank Transfer
+317,193,2025-03-17,Bank Transfer
+318,122,2025-03-17,Cash on Delivery
+319,212,2025-03-17,Bank Transfer
+320,291,2025-03-17,Credit Card
+321,163,2025-03-17,Cash on Delivery
+322,80,2025-03-17,Credit Card
+323,275,2025-03-17,Bank Transfer
+324,62,2025-03-17,Credit Card
+325,111,2025-03-18,Bank Transfer
+326,203,2025-03-18,Credit Card
+327,237,2025-03-19,Credit Card
+328,67,2025-03-19,PayPal
+329,12,2025-03-19,Credit Card
+330,170,2025-03-20,Credit Card
+331,87,2025-03-20,Cash on Delivery
+332,229,2025-03-21,PayPal
+333,126,2025-03-21,Bank Transfer
+334,215,2025-03-21,PayPal
+335,184,2025-03-21,Cash on Delivery
+336,164,2025-03-21,PayPal
+337,30,2025-03-22,Cash on Delivery
+338,124,2025-03-22,Bank Transfer
+339,295,2025-03-22,Cash on Delivery
+340,291,2025-03-23,PayPal
+341,252,2025-03-23,Credit Card
+342,113,2025-03-23,Credit Card
+343,31,2025-03-23,Credit Card
+344,270,2025-03-23,Bank Transfer
+345,52,2025-03-23,Bank Transfer
+346,90,2025-03-23,Bank Transfer
+347,158,2025-03-24,Bank Transfer
+348,201,2025-03-24,Credit Card
+349,290,2025-03-24,Credit Card
+350,46,2025-03-24,Bank Transfer
+351,225,2025-03-25,Cash on Delivery
+352,280,2025-03-25,Cash on Delivery
+353,116,2025-03-25,PayPal
+354,176,2025-03-26,PayPal
+355,248,2025-03-26,Credit Card
+356,106,2025-03-26,PayPal
+357,252,2025-03-27,PayPal
+358,219,2025-03-27,Credit Card
+359,14,2025-03-27,PayPal
+360,60,2025-03-27,Bank Transfer
+361,196,2025-03-27,Bank Transfer
+362,239,2025-03-27,Bank Transfer
+363,50,2025-03-28,Credit Card
+364,32,2025-03-28,Cash on Delivery
+365,203,2025-03-28,Credit Card
+366,86,2025-03-28,PayPal
+367,76,2025-03-29,Bank Transfer
+368,167,2025-03-29,Bank Transfer
+369,77,2025-03-29,PayPal
+370,52,2025-03-29,Bank Transfer
+371,243,2025-03-29,Credit Card
+372,206,2025-03-29,Credit Card
+373,173,2025-03-30,Bank Transfer
+374,154,2025-03-30,Cash on Delivery
+375,227,2025-03-30,PayPal
+376,207,2025-03-31,PayPal
+377,103,2025-03-31,Credit Card
+378,102,2025-03-31,Bank Transfer
+379,191,2025-03-31,Cash on Delivery
+380,47,2025-03-31,Bank Transfer
+381,84,2025-03-31,PayPal
+382,210,2025-04-01,Credit Card
+383,89,2025-04-01,Credit Card
+384,217,2025-04-01,Cash on Delivery
+385,204,2025-04-01,Credit Card
+386,288,2025-04-01,Bank Transfer
+387,134,2025-04-02,Bank Transfer
+388,207,2025-04-04,Bank Transfer
+389,133,2025-04-04,Cash on Delivery
+390,274,2025-04-04,Cash on Delivery
+391,50,2025-04-04,Cash on Delivery
+392,172,2025-04-04,Credit Card
+393,134,2025-04-06,Bank Transfer
+394,242,2025-04-06,PayPal
+395,272,2025-04-06,Bank Transfer
+396,162,2025-04-06,PayPal
+397,91,2025-04-07,Bank Transfer
+398,141,2025-04-07,PayPal
+399,67,2025-04-08,Cash on Delivery
+400,8,2025-04-08,Bank Transfer
+401,116,2025-04-08,Bank Transfer
+402,86,2025-04-08,Credit Card
+403,269,2025-04-10,Bank Transfer
+404,10,2025-04-11,PayPal
+405,259,2025-04-11,PayPal
+406,193,2025-04-11,Bank Transfer
+407,56,2025-04-11,Credit Card
+408,281,2025-04-12,Bank Transfer
+409,267,2025-04-12,Bank Transfer
+410,61,2025-04-13,Bank Transfer
+411,102,2025-04-13,PayPal
+412,21,2025-04-13,Cash on Delivery
+413,2,2025-04-13,Credit Card
+414,47,2025-04-14,Credit Card
+415,234,2025-04-14,Bank Transfer
+416,185,2025-04-14,Bank Transfer
+417,184,2025-04-15,Cash on Delivery
+418,206,2025-04-15,Cash on Delivery
+419,31,2025-04-15,PayPal
+420,225,2025-04-16,PayPal
+421,211,2025-04-17,Cash on Delivery
+422,161,2025-04-17,Credit Card
+423,49,2025-04-17,Cash on Delivery
+424,286,2025-04-17,Credit Card
+425,254,2025-04-18,PayPal
+426,165,2025-04-19,PayPal
+427,207,2025-04-19,PayPal
+428,294,2025-04-19,Cash on Delivery
+429,10,2025-04-20,Credit Card
+430,261,2025-04-21,PayPal
+431,243,2025-04-21,Bank Transfer
+432,281,2025-04-21,Bank Transfer
+433,253,2025-04-21,PayPal
+434,235,2025-04-21,PayPal
+435,231,2025-04-21,Cash on Delivery
+436,284,2025-04-21,Cash on Delivery
+437,199,2025-04-21,Bank Transfer
+438,151,2025-04-21,Cash on Delivery
+439,161,2025-04-22,PayPal
+440,68,2025-04-22,PayPal
+441,299,2025-04-22,Cash on Delivery
+442,75,2025-04-23,Credit Card
+443,83,2025-04-23,Bank Transfer
+444,17,2025-04-23,Bank Transfer
+445,122,2025-04-23,Bank Transfer
+446,214,2025-04-23,Bank Transfer
+447,104,2025-04-23,Cash on Delivery
+448,100,2025-04-24,Bank Transfer
+449,220,2025-04-25,Bank Transfer
+450,239,2025-04-25,PayPal
+451,27,2025-04-25,Bank Transfer
+452,82,2025-04-27,Cash on Delivery
+453,112,2025-04-27,Cash on Delivery
+454,229,2025-04-27,PayPal
+455,198,2025-04-28,Bank Transfer
+456,229,2025-04-28,Cash on Delivery
+457,165,2025-04-28,Credit Card
+458,274,2025-04-28,Credit Card
+459,218,2025-04-28,Credit Card
+460,79,2025-04-28,Credit Card
+461,286,2025-04-28,Credit Card
+462,208,2025-04-28,Cash on Delivery
+463,33,2025-04-29,Credit Card
+464,155,2025-04-30,Credit Card
+465,81,2025-04-30,PayPal
+466,74,2025-04-30,Bank Transfer
+467,294,2025-04-30,Cash on Delivery
+468,177,2025-04-30,PayPal
+469,100,2025-04-30,Credit Card
+470,237,2025-05-01,Credit Card
+471,250,2025-05-01,Bank Transfer
+472,36,2025-05-01,PayPal
+473,79,2025-05-01,Bank Transfer
+474,224,2025-05-01,Bank Transfer
+475,229,2025-05-01,Bank Transfer
+476,72,2025-05-02,PayPal
+477,16,2025-05-02,Cash on Delivery
+478,277,2025-05-02,Cash on Delivery
+479,149,2025-05-02,PayPal
+480,85,2025-05-02,PayPal
+481,250,2025-05-02,PayPal
+482,266,2025-05-04,Bank Transfer
+483,135,2025-05-04,PayPal
+484,115,2025-05-04,Cash on Delivery
+485,226,2025-05-04,PayPal
+486,77,2025-05-05,PayPal
+487,213,2025-05-05,Bank Transfer
+488,246,2025-05-05,PayPal
+489,23,2025-05-05,PayPal
+490,294,2025-05-05,PayPal
+491,93,2025-05-05,Cash on Delivery
+492,242,2025-05-06,Cash on Delivery
+493,299,2025-05-06,PayPal
+494,36,2025-05-06,PayPal
+495,77,2025-05-06,Credit Card
+496,273,2025-05-06,Credit Card
+497,277,2025-05-07,Credit Card
+498,196,2025-05-07,Bank Transfer
+499,131,2025-05-07,Cash on Delivery
+500,4,2025-05-08,Credit Card
+501,162,2025-05-08,Cash on Delivery
+502,275,2025-05-09,Cash on Delivery
+503,283,2025-05-09,Cash on Delivery
+504,130,2025-05-09,Bank Transfer
+505,229,2025-05-09,PayPal
+506,282,2025-05-10,Credit Card
+507,75,2025-05-10,Cash on Delivery
+508,206,2025-05-11,Bank Transfer
+509,254,2025-05-11,Cash on Delivery
+510,147,2025-05-11,PayPal
+511,265,2025-05-11,PayPal
+512,1,2025-05-11,PayPal
+513,103,2025-05-12,Credit Card
+514,146,2025-05-12,Bank Transfer
+515,295,2025-05-13,Credit Card
+516,258,2025-05-13,Bank Transfer
+517,227,2025-05-13,Cash on Delivery
+518,60,2025-05-13,Bank Transfer
+519,118,2025-05-13,Bank Transfer
+520,176,2025-05-14,Credit Card
+521,294,2025-05-15,Bank Transfer
+522,103,2025-05-15,PayPal
+523,128,2025-05-15,Bank Transfer
+524,253,2025-05-15,Credit Card
+525,162,2025-05-15,Cash on Delivery
+526,28,2025-05-16,Cash on Delivery
+527,266,2025-05-16,Cash on Delivery
+528,52,2025-05-16,Bank Transfer
+529,138,2025-05-16,Cash on Delivery
+530,191,2025-05-17,Bank Transfer
+531,139,2025-05-17,PayPal
+532,216,2025-05-17,Cash on Delivery
+533,250,2025-05-17,Bank Transfer
+534,31,2025-05-17,PayPal
+535,185,2025-05-17,Bank Transfer
+536,276,2025-05-18,PayPal
+537,41,2025-05-18,Cash on Delivery
+538,293,2025-05-18,Cash on Delivery
+539,176,2025-05-18,PayPal
+540,139,2025-05-19,Cash on Delivery
+541,95,2025-05-19,Credit Card
+542,108,2025-05-19,PayPal
+543,43,2025-05-19,Credit Card
+544,127,2025-05-19,Bank Transfer
+545,244,2025-05-19,Cash on Delivery
+546,289,2025-05-20,Cash on Delivery
+547,158,2025-05-21,Bank Transfer
+548,147,2025-05-21,Cash on Delivery
+549,5,2025-05-22,Cash on Delivery
+550,211,2025-05-22,Cash on Delivery
+551,41,2025-05-22,Cash on Delivery
+552,146,2025-05-22,Bank Transfer
+553,232,2025-05-22,Bank Transfer
+554,53,2025-05-22,Bank Transfer
+555,78,2025-05-23,Credit Card
+556,170,2025-05-23,Credit Card
+557,279,2025-05-23,Cash on Delivery
+558,128,2025-05-24,Cash on Delivery
+559,243,2025-05-24,Cash on Delivery
+560,63,2025-05-24,Bank Transfer
+561,223,2025-05-24,Bank Transfer
+562,300,2025-05-24,Credit Card
+563,46,2025-05-24,PayPal
+564,31,2025-05-25,Credit Card
+565,250,2025-05-25,PayPal
+566,11,2025-05-25,Cash on Delivery
+567,287,2025-05-25,Bank Transfer
+568,284,2025-05-25,PayPal
+569,231,2025-05-25,Bank Transfer
+570,187,2025-05-26,PayPal
+571,269,2025-05-26,Cash on Delivery
+572,165,2025-05-26,Credit Card
+573,92,2025-05-28,Credit Card
+574,17,2025-05-28,Cash on Delivery
+575,37,2025-05-28,Credit Card
+576,32,2025-05-28,Bank Transfer
+577,156,2025-05-28,Credit Card
+578,273,2025-05-28,Cash on Delivery
+579,92,2025-05-28,Cash on Delivery
+580,184,2025-05-28,Cash on Delivery
+581,227,2025-05-29,Bank Transfer
+582,124,2025-05-29,PayPal
+583,1,2025-05-29,Credit Card
+584,154,2025-05-29,PayPal
+585,262,2025-05-29,PayPal
+586,188,2025-05-30,PayPal
+587,205,2025-05-30,PayPal
+588,248,2025-05-30,PayPal
+589,41,2025-05-31,Credit Card
+590,196,2025-05-31,Credit Card
+591,168,2025-05-31,PayPal
+592,295,2025-05-31,Credit Card
+593,293,2025-06-01,Credit Card
+594,287,2025-06-01,PayPal
+595,125,2025-06-01,Credit Card
+596,212,2025-06-01,Cash on Delivery
+597,157,2025-06-02,PayPal
+598,103,2025-06-02,Bank Transfer
+599,28,2025-06-02,PayPal
+600,157,2025-06-02,Cash on Delivery
+601,248,2025-06-03,PayPal
+602,270,2025-06-03,Credit Card
+603,28,2025-06-04,Cash on Delivery
+604,139,2025-06-04,Bank Transfer
+605,198,2025-06-04,PayPal
+606,235,2025-06-05,Credit Card
+607,157,2025-06-05,Bank Transfer
+608,121,2025-06-05,Bank Transfer
+609,199,2025-06-05,Credit Card
+610,196,2025-06-06,PayPal
+611,278,2025-06-06,PayPal
+612,104,2025-06-06,PayPal
+613,81,2025-06-06,Bank Transfer
+614,61,2025-06-06,PayPal
+615,156,2025-06-06,Cash on Delivery
+616,137,2025-06-07,PayPal
+617,41,2025-06-07,Cash on Delivery
+618,95,2025-06-07,Cash on Delivery
+619,139,2025-06-07,Cash on Delivery
+620,34,2025-06-07,PayPal
+621,22,2025-06-07,Cash on Delivery
+622,269,2025-06-07,Credit Card
+623,22,2025-06-07,PayPal
+624,226,2025-06-07,Cash on Delivery
+625,28,2025-06-08,PayPal
+626,280,2025-06-08,PayPal
+627,233,2025-06-08,Credit Card
+628,59,2025-06-08,Cash on Delivery
+629,195,2025-06-09,Credit Card
+630,75,2025-06-09,PayPal
+631,159,2025-06-09,Cash on Delivery
+632,130,2025-06-09,Credit Card
+633,244,2025-06-09,Cash on Delivery
+634,286,2025-06-10,PayPal
+635,29,2025-06-10,Bank Transfer
+636,296,2025-06-10,Bank Transfer
+637,294,2025-06-11,PayPal
+638,195,2025-06-11,Credit Card
+639,270,2025-06-12,Cash on Delivery
+640,271,2025-06-13,Credit Card
+641,270,2025-06-13,Bank Transfer
+642,255,2025-06-13,Cash on Delivery
+643,1,2025-06-13,Credit Card
+644,107,2025-06-13,Cash on Delivery
+645,131,2025-06-13,Credit Card
+646,171,2025-06-14,Bank Transfer
+647,246,2025-06-14,Cash on Delivery
+648,247,2025-06-14,PayPal
+649,162,2025-06-14,Credit Card
+650,34,2025-06-14,PayPal
+651,200,2025-06-14,PayPal
+652,17,2025-06-15,Bank Transfer
+653,155,2025-06-15,PayPal
+654,104,2025-06-15,Credit Card
+655,159,2025-06-16,Bank Transfer
+656,106,2025-06-16,Credit Card
+657,24,2025-06-17,Credit Card
+658,103,2025-06-17,PayPal
+659,77,2025-06-17,PayPal
+660,106,2025-06-17,Bank Transfer
+661,88,2025-06-17,Credit Card
+662,15,2025-06-18,Cash on Delivery
+663,28,2025-06-18,Credit Card
+664,274,2025-06-19,Credit Card
+665,239,2025-06-19,Cash on Delivery
+666,187,2025-06-20,Cash on Delivery
+667,233,2025-06-20,Cash on Delivery
+668,58,2025-06-20,Bank Transfer
+669,261,2025-06-20,Credit Card
+670,206,2025-06-20,Cash on Delivery
+671,247,2025-06-20,Cash on Delivery
+672,221,2025-06-20,Cash on Delivery
+673,238,2025-06-21,Bank Transfer
+674,158,2025-06-21,Cash on Delivery
+675,195,2025-06-21,Bank Transfer
+676,76,2025-06-21,PayPal
+677,163,2025-06-22,Bank Transfer
+678,262,2025-06-22,Cash on Delivery
+679,28,2025-06-22,Credit Card
+680,196,2025-06-23,Cash on Delivery
+681,285,2025-06-23,Cash on Delivery
+682,37,2025-06-24,Credit Card
+683,44,2025-06-24,PayPal
+684,218,2025-06-24,Cash on Delivery
+685,122,2025-06-24,Bank Transfer
+686,58,2025-06-24,Cash on Delivery
+687,144,2025-06-25,Cash on Delivery
+688,46,2025-06-25,PayPal
+689,28,2025-06-25,Bank Transfer
+690,263,2025-06-25,Cash on Delivery
+691,156,2025-06-25,Bank Transfer
+692,297,2025-06-25,PayPal
+693,14,2025-06-25,Bank Transfer
+694,141,2025-06-25,Bank Transfer
+695,90,2025-06-25,PayPal
+696,17,2025-06-26,Bank Transfer
+697,79,2025-06-26,Cash on Delivery
+698,177,2025-06-26,Credit Card
+699,273,2025-06-27,PayPal
+700,7,2025-06-28,Bank Transfer
+701,222,2025-06-28,Bank Transfer
+702,124,2025-06-28,PayPal
+703,5,2025-06-28,Credit Card
+704,180,2025-06-30,PayPal
+705,30,2025-06-30,PayPal
+706,45,2025-06-30,PayPal
+707,39,2025-07-01,Cash on Delivery
+708,38,2025-07-01,Bank Transfer
+709,171,2025-07-01,Credit Card
+710,202,2025-07-02,PayPal
+711,227,2025-07-02,Bank Transfer
+712,37,2025-07-02,Bank Transfer
+713,78,2025-07-02,Bank Transfer
+714,36,2025-07-02,PayPal
+715,63,2025-07-02,Bank Transfer
+716,42,2025-07-04,Cash on Delivery
+717,98,2025-07-04,Bank Transfer
+718,123,2025-07-05,Cash on Delivery
+719,19,2025-07-05,Bank Transfer
+720,208,2025-07-05,Credit Card
+721,275,2025-07-05,PayPal
+722,10,2025-07-06,Cash on Delivery
+723,8,2025-07-06,PayPal
+724,234,2025-07-06,PayPal
+725,255,2025-07-06,PayPal
+726,173,2025-07-06,Cash on Delivery
+727,24,2025-07-07,PayPal
+728,190,2025-07-07,PayPal
+729,9,2025-07-07,Cash on Delivery
+730,92,2025-07-07,Credit Card
+731,74,2025-07-07,Bank Transfer
+732,155,2025-07-09,Bank Transfer
+733,186,2025-07-09,PayPal
+734,77,2025-07-09,Cash on Delivery
+735,129,2025-07-10,Bank Transfer
+736,264,2025-07-10,Credit Card
+737,297,2025-07-10,Bank Transfer
+738,103,2025-07-11,Cash on Delivery
+739,28,2025-07-11,Cash on Delivery
+740,199,2025-07-11,Bank Transfer
+741,139,2025-07-11,PayPal
+742,70,2025-07-11,Credit Card
+743,81,2025-07-11,PayPal
+744,111,2025-07-12,Cash on Delivery
+745,297,2025-07-12,PayPal
+746,21,2025-07-12,Cash on Delivery
+747,202,2025-07-12,Cash on Delivery
+748,124,2025-07-12,Credit Card
+749,152,2025-07-13,PayPal
+750,157,2025-07-13,PayPal
+751,190,2025-07-13,Cash on Delivery
+752,198,2025-07-13,Bank Transfer
+753,139,2025-07-13,PayPal
+754,29,2025-07-14,Bank Transfer
+755,188,2025-07-14,Cash on Delivery
+756,90,2025-07-14,Credit Card
+757,298,2025-07-15,PayPal
+758,217,2025-07-15,Bank Transfer
+759,177,2025-07-15,Cash on Delivery
+760,189,2025-07-15,Credit Card
+761,92,2025-07-15,Bank Transfer
+762,142,2025-07-16,Credit Card
+763,12,2025-07-16,Bank Transfer
+764,150,2025-07-16,PayPal
+765,267,2025-07-16,Bank Transfer
+766,235,2025-07-16,Bank Transfer
+767,25,2025-07-18,PayPal
+768,147,2025-07-18,PayPal
+769,122,2025-07-18,Credit Card
+770,65,2025-07-18,Cash on Delivery
+771,230,2025-07-19,PayPal
+772,164,2025-07-19,PayPal
+773,260,2025-07-19,Bank Transfer
+774,227,2025-07-19,Bank Transfer
+775,21,2025-07-19,PayPal
+776,206,2025-07-20,PayPal
+777,114,2025-07-20,Bank Transfer
+778,45,2025-07-20,Cash on Delivery
+779,185,2025-07-21,Cash on Delivery
+780,191,2025-07-21,Credit Card
+781,228,2025-07-21,Cash on Delivery
+782,45,2025-07-22,PayPal
+783,34,2025-07-22,Cash on Delivery
+784,140,2025-07-22,Cash on Delivery
+785,149,2025-07-23,Cash on Delivery
+786,156,2025-07-23,Cash on Delivery
+787,214,2025-07-23,PayPal
+788,186,2025-07-23,Cash on Delivery
+789,9,2025-07-23,Bank Transfer
+790,237,2025-07-24,PayPal
+791,25,2025-07-24,Bank Transfer
+792,49,2025-07-24,PayPal
+793,274,2025-07-24,Bank Transfer
+794,191,2025-07-24,Cash on Delivery
+795,287,2025-07-24,Credit Card
+796,186,2025-07-24,PayPal
+797,73,2025-07-25,PayPal
+798,10,2025-07-25,Cash on Delivery
+799,61,2025-07-25,Bank Transfer
+800,6,2025-07-25,Credit Card
+801,103,2025-07-26,PayPal
+802,181,2025-07-26,PayPal
+803,297,2025-07-26,Credit Card
+804,276,2025-07-26,Credit Card
+805,244,2025-07-26,Bank Transfer
+806,182,2025-07-26,Cash on Delivery
+807,57,2025-07-26,PayPal
+808,234,2025-07-27,Bank Transfer
+809,189,2025-07-27,PayPal
+810,54,2025-07-28,Cash on Delivery
+811,53,2025-07-28,PayPal
+812,174,2025-07-28,PayPal
+813,140,2025-07-28,Cash on Delivery
+814,56,2025-07-29,Credit Card
+815,28,2025-07-29,Credit Card
+816,50,2025-07-29,Credit Card
+817,278,2025-07-30,Bank Transfer
+818,221,2025-07-30,Credit Card
+819,85,2025-07-30,Cash on Delivery
+820,284,2025-07-30,Cash on Delivery
+821,194,2025-07-30,Bank Transfer
+822,188,2025-07-30,Bank Transfer
+823,195,2025-07-30,Credit Card
+824,34,2025-08-01,Bank Transfer
+825,236,2025-08-02,Cash on Delivery
+826,293,2025-08-02,Cash on Delivery
+827,255,2025-08-02,Bank Transfer
+828,104,2025-08-02,Cash on Delivery
+829,148,2025-08-02,Bank Transfer
+830,206,2025-08-03,PayPal
+831,49,2025-08-03,Bank Transfer
+832,178,2025-08-03,Credit Card
+833,213,2025-08-03,Cash on Delivery
+834,96,2025-08-04,Cash on Delivery
+835,273,2025-08-04,Cash on Delivery
+836,187,2025-08-05,Cash on Delivery
+837,211,2025-08-05,Bank Transfer
+838,147,2025-08-06,PayPal
+839,77,2025-08-06,PayPal
+840,238,2025-08-06,Cash on Delivery
+841,133,2025-08-06,Bank Transfer
+842,29,2025-08-07,Credit Card
+843,204,2025-08-07,PayPal
+844,269,2025-08-09,Bank Transfer
+845,121,2025-08-09,Cash on Delivery
+846,141,2025-08-09,Cash on Delivery
+847,127,2025-08-10,Bank Transfer
+848,11,2025-08-11,Credit Card
+849,130,2025-08-11,Cash on Delivery
+850,227,2025-08-11,Cash on Delivery
+851,121,2025-08-12,Bank Transfer
+852,18,2025-08-12,Bank Transfer
+853,242,2025-08-13,Cash on Delivery
+854,34,2025-08-13,Bank Transfer
+855,228,2025-08-13,PayPal
+856,157,2025-08-13,Bank Transfer
+857,128,2025-08-13,PayPal
+858,168,2025-08-13,Bank Transfer
+859,202,2025-08-13,Cash on Delivery
+860,46,2025-08-13,Cash on Delivery
+861,134,2025-08-14,PayPal
+862,291,2025-08-14,Credit Card
+863,223,2025-08-15,Cash on Delivery
+864,196,2025-08-15,PayPal
+865,75,2025-08-15,Credit Card
+866,299,2025-08-15,Cash on Delivery
+867,69,2025-08-15,Bank Transfer
+868,171,2025-08-16,PayPal
+869,196,2025-08-16,Bank Transfer
+870,87,2025-08-16,Cash on Delivery
+871,73,2025-08-16,Bank Transfer
+872,66,2025-08-17,Cash on Delivery
+873,136,2025-08-17,Bank Transfer
+874,97,2025-08-17,PayPal
+875,19,2025-08-17,Cash on Delivery
+876,288,2025-08-18,Cash on Delivery
+877,146,2025-08-18,PayPal
+878,300,2025-08-18,PayPal
+879,93,2025-08-18,Cash on Delivery
+880,49,2025-08-18,Bank Transfer
+881,202,2025-08-19,Bank Transfer
+882,15,2025-08-19,Credit Card
+883,23,2025-08-19,Cash on Delivery
+884,166,2025-08-19,Credit Card
+885,92,2025-08-20,PayPal
+886,62,2025-08-20,Bank Transfer
+887,189,2025-08-21,PayPal
+888,217,2025-08-21,Bank Transfer
+889,21,2025-08-21,Bank Transfer
+890,43,2025-08-21,Bank Transfer
+891,268,2025-08-21,Cash on Delivery
+892,49,2025-08-22,Cash on Delivery
+893,59,2025-08-22,Cash on Delivery
+894,214,2025-08-22,Bank Transfer
+895,175,2025-08-22,PayPal
+896,55,2025-08-22,Cash on Delivery
+897,60,2025-08-23,Credit Card
+898,250,2025-08-23,Bank Transfer
+899,70,2025-08-23,Credit Card
+900,108,2025-08-23,Cash on Delivery
+901,98,2025-08-23,Credit Card
+902,228,2025-08-24,Cash on Delivery
+903,27,2025-08-24,Bank Transfer
+904,213,2025-08-24,Cash on Delivery
+905,250,2025-08-24,PayPal
+906,217,2025-08-24,Bank Transfer
+907,243,2025-08-24,Credit Card
+908,99,2025-08-24,Cash on Delivery
+909,240,2025-08-25,PayPal
+910,83,2025-08-25,PayPal
+911,103,2025-08-25,PayPal
+912,10,2025-08-25,Bank Transfer
+913,33,2025-08-25,Bank Transfer
+914,182,2025-08-25,Credit Card
+915,235,2025-08-26,Credit Card
+916,53,2025-08-26,Credit Card
+917,106,2025-08-26,Bank Transfer
+918,256,2025-08-26,Credit Card
+919,63,2025-08-26,PayPal
+920,88,2025-08-27,Credit Card
+921,78,2025-08-27,Cash on Delivery
+922,235,2025-08-27,Bank Transfer
+923,265,2025-08-28,Credit Card
+924,206,2025-08-28,PayPal
+925,152,2025-08-28,Cash on Delivery
+926,271,2025-08-28,PayPal
+927,208,2025-08-30,PayPal
+928,267,2025-08-30,Bank Transfer
+929,267,2025-08-30,Bank Transfer
+930,124,2025-08-30,Bank Transfer
+931,64,2025-08-30,Credit Card
+932,294,2025-08-30,Credit Card
+933,180,2025-08-31,Bank Transfer
+934,265,2025-09-01,PayPal
+935,48,2025-09-01,Credit Card
+936,287,2025-09-01,Cash on Delivery
+937,214,2025-09-02,PayPal
+938,67,2025-09-02,Credit Card
+939,287,2025-09-02,Bank Transfer
+940,149,2025-09-03,Credit Card
+941,156,2025-09-03,Bank Transfer
+942,94,2025-09-03,Cash on Delivery
+943,179,2025-09-03,Credit Card
+944,294,2025-09-03,Bank Transfer
+945,236,2025-09-04,Cash on Delivery
+946,120,2025-09-04,Cash on Delivery
+947,85,2025-09-04,Credit Card
+948,278,2025-09-04,Credit Card
+949,62,2025-09-04,PayPal
+950,297,2025-09-05,Cash on Delivery
+951,165,2025-09-05,Cash on Delivery
+952,175,2025-09-05,Cash on Delivery
+953,196,2025-09-05,Bank Transfer
+954,278,2025-09-06,PayPal
+955,209,2025-09-06,PayPal
+956,93,2025-09-06,Credit Card
+957,51,2025-09-06,Bank Transfer
+958,62,2025-09-06,Credit Card
+959,122,2025-09-06,Cash on Delivery
+960,248,2025-09-06,Credit Card
+961,65,2025-09-07,Bank Transfer
+962,87,2025-09-07,PayPal
+963,1,2025-09-07,Credit Card
+964,145,2025-09-07,Credit Card
+965,154,2025-09-08,Credit Card
+966,176,2025-09-11,Bank Transfer
+967,169,2025-09-11,Credit Card
+968,3,2025-09-12,Credit Card
+969,276,2025-09-12,Credit Card
+970,228,2025-09-12,Credit Card
+971,64,2025-09-12,Cash on Delivery
+972,184,2025-09-12,PayPal
+973,114,2025-09-12,PayPal
+974,57,2025-09-13,Bank Transfer
+975,34,2025-09-13,PayPal
+976,292,2025-09-13,PayPal
+977,287,2025-09-13,Cash on Delivery
+978,166,2025-09-13,Cash on Delivery
+979,23,2025-09-13,PayPal
+980,273,2025-09-14,Cash on Delivery
+981,13,2025-09-14,PayPal
+982,15,2025-09-14,Cash on Delivery
+983,28,2025-09-15,Bank Transfer
+984,225,2025-09-15,Credit Card
+985,66,2025-09-15,Credit Card
+986,287,2025-09-15,Credit Card
+987,6,2025-09-16,Cash on Delivery
+988,169,2025-09-16,PayPal
+989,35,2025-09-16,PayPal
+990,216,2025-09-16,Cash on Delivery
+991,224,2025-09-16,Bank Transfer
+992,189,2025-09-17,Credit Card
+993,28,2025-09-17,Cash on Delivery
+994,240,2025-09-17,Bank Transfer
+995,233,2025-09-18,Credit Card
+996,123,2025-09-18,Cash on Delivery
+997,186,2025-09-18,Credit Card
+998,285,2025-09-18,Credit Card
+999,185,2025-09-18,Credit Card
+1000,135,2025-09-19,PayPal
+1001,135,2025-09-19,Credit Card
+1002,195,2025-09-19,Credit Card
+1003,88,2025-09-20,Cash on Delivery
+1004,67,2025-09-20,PayPal
+1005,220,2025-09-20,PayPal
+1006,97,2025-09-20,Bank Transfer
+1007,65,2025-09-20,Cash on Delivery
+1008,261,2025-09-21,Bank Transfer
+1009,243,2025-09-21,Bank Transfer
+1010,203,2025-09-21,PayPal
+1011,282,2025-09-21,Credit Card
+1012,266,2025-09-21,Bank Transfer
+1013,173,2025-09-21,Cash on Delivery
+1014,92,2025-09-22,Cash on Delivery
+1015,43,2025-09-22,Bank Transfer
+1016,51,2025-09-22,Credit Card
+1017,280,2025-09-22,PayPal
+1018,71,2025-09-23,Bank Transfer
+1019,145,2025-09-23,Bank Transfer
+1020,204,2025-09-23,PayPal
+1021,265,2025-09-23,Cash on Delivery
+1022,286,2025-09-24,Credit Card
+1023,174,2025-09-24,PayPal
+1024,12,2025-09-24,Credit Card
+1025,294,2025-09-24,Cash on Delivery
+1026,169,2025-09-24,Cash on Delivery
+1027,251,2025-09-24,Credit Card
+1028,269,2025-09-25,Credit Card
+1029,81,2025-09-25,Credit Card
+1030,200,2025-09-25,PayPal
+1031,82,2025-09-25,Bank Transfer
+1032,104,2025-09-26,Credit Card
+1033,127,2025-09-26,Bank Transfer
+1034,153,2025-09-26,Cash on Delivery
+1035,222,2025-09-26,Cash on Delivery
+1036,81,2025-09-26,Bank Transfer
+1037,189,2025-09-27,Credit Card
+1038,210,2025-09-27,Cash on Delivery
+1039,237,2025-09-27,Credit Card
+1040,196,2025-09-27,Bank Transfer
+1041,238,2025-09-27,Cash on Delivery
+1042,83,2025-09-27,PayPal
+1043,91,2025-09-28,Bank Transfer
+1044,87,2025-09-28,Credit Card
+1045,79,2025-09-28,Cash on Delivery
+1046,268,2025-09-29,Credit Card
+1047,104,2025-09-29,PayPal
+1048,8,2025-09-29,Bank Transfer
+1049,86,2025-09-30,PayPal
+1050,56,2025-09-30,Bank Transfer
+1051,203,2025-09-30,Cash on Delivery
+1052,55,2025-09-30,Bank Transfer
+1053,143,2025-10-01,Bank Transfer
+1054,211,2025-10-01,Bank Transfer
+1055,167,2025-10-01,Cash on Delivery
+1056,35,2025-10-01,Bank Transfer
+1057,230,2025-10-02,Cash on Delivery
+1058,11,2025-10-02,Credit Card
+1059,31,2025-10-02,PayPal
+1060,20,2025-10-02,PayPal
+1061,148,2025-10-02,Credit Card
+1062,128,2025-10-03,PayPal
+1063,99,2025-10-03,Credit Card
+1064,282,2025-10-03,PayPal
+1065,160,2025-10-03,PayPal
+1066,128,2025-10-04,Bank Transfer
+1067,41,2025-10-04,Bank Transfer
+1068,80,2025-10-04,Cash on Delivery
+1069,219,2025-10-04,Credit Card
+1070,146,2025-10-05,Cash on Delivery
+1071,3,2025-10-05,Credit Card
+1072,251,2025-10-06,Bank Transfer
+1073,64,2025-10-06,Cash on Delivery
+1074,179,2025-10-06,Cash on Delivery
+1075,125,2025-10-06,Cash on Delivery
+1076,76,2025-10-06,Bank Transfer
+1077,197,2025-10-07,Cash on Delivery
+1078,217,2025-10-07,PayPal
+1079,211,2025-10-07,Credit Card
+1080,177,2025-10-07,PayPal
+1081,252,2025-10-08,Credit Card
+1082,269,2025-10-08,Cash on Delivery
+1083,69,2025-10-08,PayPal
+1084,31,2025-10-08,PayPal
+1085,41,2025-10-09,Bank Transfer
+1086,142,2025-10-09,Credit Card
+1087,5,2025-10-09,Credit Card
+1088,109,2025-10-09,Credit Card
+1089,220,2025-10-09,Bank Transfer
+1090,30,2025-10-09,Bank Transfer
+1091,63,2025-10-10,Bank Transfer
+1092,264,2025-10-10,Cash on Delivery
+1093,185,2025-10-10,Credit Card
+1094,42,2025-10-10,Bank Transfer
+1095,74,2025-10-10,Credit Card
+1096,229,2025-10-11,Credit Card
+1097,15,2025-10-11,PayPal
+1098,64,2025-10-11,PayPal
+1099,194,2025-10-11,Cash on Delivery
+1100,97,2025-10-11,Credit Card
+1101,32,2025-10-11,PayPal
+1102,114,2025-10-12,Credit Card
+1103,234,2025-10-12,PayPal
+1104,159,2025-10-12,Credit Card
+1105,171,2025-10-13,PayPal
+1106,250,2025-10-13,Cash on Delivery
+1107,217,2025-10-13,Cash on Delivery
+1108,100,2025-10-14,Cash on Delivery
+1109,298,2025-10-14,Credit Card
+1110,75,2025-10-15,PayPal
+1111,295,2025-10-15,Credit Card
+1112,50,2025-10-15,Bank Transfer
+1113,207,2025-10-16,PayPal
+1114,204,2025-10-16,Cash on Delivery
+1115,141,2025-10-17,Cash on Delivery
+1116,116,2025-10-17,Credit Card
+1117,223,2025-10-17,Bank Transfer
+1118,95,2025-10-17,Cash on Delivery
+1119,275,2025-10-17,Cash on Delivery
+1120,276,2025-10-18,Credit Card
+1121,229,2025-10-19,Bank Transfer
+1122,295,2025-10-19,PayPal
+1123,44,2025-10-19,Credit Card
+1124,154,2025-10-20,Credit Card
+1125,161,2025-10-20,Bank Transfer
+1126,19,2025-10-20,PayPal
+1127,143,2025-10-21,PayPal
+1128,131,2025-10-22,Cash on Delivery
+1129,99,2025-10-22,Bank Transfer
+1130,195,2025-10-22,Credit Card
+1131,34,2025-10-23,Bank Transfer
+1132,140,2025-10-23,PayPal
+1133,114,2025-10-23,Cash on Delivery
+1134,270,2025-10-23,Bank Transfer
+1135,51,2025-10-23,Credit Card
+1136,177,2025-10-24,Cash on Delivery
+1137,194,2025-10-24,Bank Transfer
+1138,128,2025-10-24,Cash on Delivery
+1139,118,2025-10-24,Bank Transfer
+1140,161,2025-10-24,Credit Card
+1141,30,2025-10-25,Credit Card
+1142,246,2025-10-25,Cash on Delivery
+1143,98,2025-10-25,Credit Card
+1144,230,2025-10-25,PayPal
+1145,264,2025-10-25,Bank Transfer
+1146,195,2025-10-26,PayPal
+1147,149,2025-10-26,Bank Transfer
+1148,264,2025-10-26,Credit Card
+1149,180,2025-10-27,PayPal
+1150,264,2025-10-27,PayPal
+1151,192,2025-10-27,Bank Transfer
+1152,225,2025-10-28,PayPal
+1153,184,2025-10-28,PayPal
+1154,21,2025-10-28,PayPal
+1155,61,2025-10-28,Cash on Delivery
+1156,200,2025-10-29,PayPal
+1157,65,2025-10-29,PayPal
+1158,220,2025-10-29,Credit Card
+1159,144,2025-10-31,Credit Card
+1160,53,2025-10-31,PayPal
+1161,62,2025-10-31,PayPal
+1162,47,2025-11-01,Credit Card
+1163,246,2025-11-01,Credit Card
+1164,215,2025-11-01,PayPal
+1165,147,2025-11-01,Cash on Delivery
+1166,50,2025-11-02,Credit Card
+1167,271,2025-11-02,Bank Transfer
+1168,197,2025-11-02,Credit Card
+1169,62,2025-11-02,Credit Card
+1170,39,2025-11-03,Bank Transfer
+1171,23,2025-11-03,PayPal
+1172,178,2025-11-03,Bank Transfer
+1173,258,2025-11-03,Credit Card
+1174,24,2025-11-03,Credit Card
+1175,263,2025-11-03,Credit Card
+1176,288,2025-11-03,Cash on Delivery
+1177,5,2025-11-03,Cash on Delivery
+1178,122,2025-11-04,Bank Transfer
+1179,143,2025-11-04,PayPal
+1180,1,2025-11-04,Bank Transfer
+1181,210,2025-11-04,Bank Transfer
+1182,91,2025-11-04,Bank Transfer
+1183,55,2025-11-04,Cash on Delivery
+1184,167,2025-11-05,Bank Transfer
+1185,229,2025-11-05,PayPal
+1186,91,2025-11-05,PayPal
+1187,202,2025-11-05,PayPal
+1188,219,2025-11-05,PayPal
+1189,52,2025-11-05,Cash on Delivery
+1190,138,2025-11-05,PayPal
+1191,44,2025-11-07,PayPal
+1192,84,2025-11-07,Bank Transfer
+1193,279,2025-11-07,Credit Card
+1194,279,2025-11-07,Bank Transfer
+1195,13,2025-11-08,PayPal
+1196,252,2025-11-08,PayPal
+1197,145,2025-11-08,Bank Transfer
+1198,61,2025-11-08,Bank Transfer
+1199,78,2025-11-08,PayPal
+1200,147,2025-11-08,Bank Transfer
+1201,189,2025-11-08,Bank Transfer
+1202,76,2025-11-08,Bank Transfer
+1203,58,2025-11-08,Cash on Delivery
+1204,181,2025-11-08,Bank Transfer
+1205,215,2025-11-09,Cash on Delivery
+1206,113,2025-11-09,Credit Card
+1207,186,2025-11-09,Cash on Delivery
+1208,72,2025-11-09,Bank Transfer
+1209,61,2025-11-09,PayPal
+1210,38,2025-11-09,Cash on Delivery
+1211,41,2025-11-09,PayPal
+1212,214,2025-11-09,PayPal
+1213,154,2025-11-09,Cash on Delivery
+1214,31,2025-11-09,Credit Card
+1215,217,2025-11-09,Cash on Delivery
+1216,194,2025-11-10,PayPal
+1217,201,2025-11-10,PayPal
+1218,245,2025-11-10,Bank Transfer
+1219,54,2025-11-10,Credit Card
+1220,84,2025-11-10,Credit Card
+1221,6,2025-11-10,Bank Transfer
+1222,138,2025-11-11,Credit Card
+1223,24,2025-11-11,Credit Card
+1224,257,2025-11-11,PayPal
+1225,170,2025-11-11,Cash on Delivery
+1226,13,2025-11-11,Cash on Delivery
+1227,119,2025-11-11,PayPal
+1228,265,2025-11-11,Bank Transfer
+1229,39,2025-11-12,PayPal
+1230,49,2025-11-12,Cash on Delivery
+1231,181,2025-11-12,Credit Card
+1232,133,2025-11-12,Cash on Delivery
+1233,250,2025-11-12,Credit Card
+1234,188,2025-11-12,Bank Transfer
+1235,22,2025-11-12,Credit Card
+1236,54,2025-11-13,Bank Transfer
+1237,179,2025-11-13,Cash on Delivery
+1238,222,2025-11-13,PayPal
+1239,233,2025-11-13,Credit Card
+1240,291,2025-11-13,Credit Card
+1241,217,2025-11-13,Bank Transfer
+1242,208,2025-11-13,Credit Card
+1243,95,2025-11-13,Credit Card
+1244,153,2025-11-13,PayPal
+1245,275,2025-11-13,PayPal
+1246,40,2025-11-13,PayPal
+1247,76,2025-11-13,Cash on Delivery
+1248,231,2025-11-13,PayPal
+1249,86,2025-11-13,Cash on Delivery
+1250,8,2025-11-13,Bank Transfer
+1251,212,2025-11-13,Cash on Delivery
+1252,91,2025-11-13,Cash on Delivery
+1253,224,2025-11-14,Bank Transfer
+1254,46,2025-11-14,Credit Card
+1255,258,2025-11-14,Credit Card
+1256,59,2025-11-14,PayPal
+1257,260,2025-11-14,Bank Transfer
+1258,213,2025-11-15,Credit Card
+1259,192,2025-11-15,Bank Transfer
+1260,99,2025-11-15,Cash on Delivery
+1261,66,2025-11-15,Cash on Delivery
+1262,224,2025-11-15,PayPal
+1263,259,2025-11-15,Credit Card
+1264,48,2025-11-15,Credit Card
+1265,41,2025-11-15,Cash on Delivery
+1266,233,2025-11-15,Bank Transfer
+1267,100,2025-11-15,PayPal
+1268,53,2025-11-16,Credit Card
+1269,254,2025-11-16,Bank Transfer
+1270,212,2025-11-16,Credit Card
+1271,83,2025-11-17,PayPal
+1272,61,2025-11-17,Bank Transfer
+1273,131,2025-11-17,Credit Card
+1274,111,2025-11-18,Bank Transfer
+1275,168,2025-11-19,PayPal
+1276,141,2025-11-19,Cash on Delivery
+1277,240,2025-11-19,Cash on Delivery
+1278,53,2025-11-19,Bank Transfer
+1279,229,2025-11-19,Cash on Delivery
+1280,33,2025-11-20,Cash on Delivery
+1281,210,2025-11-20,Bank Transfer
+1282,96,2025-11-20,Bank Transfer
+1283,75,2025-11-20,Bank Transfer
+1284,6,2025-11-20,Bank Transfer
+1285,288,2025-11-20,Credit Card
+1286,39,2025-11-20,Cash on Delivery
+1287,62,2025-11-21,Credit Card
+1288,146,2025-11-21,Credit Card
+1289,68,2025-11-21,Cash on Delivery
+1290,21,2025-11-21,Bank Transfer
+1291,49,2025-11-21,Cash on Delivery
+1292,285,2025-11-21,Bank Transfer
+1293,53,2025-11-21,Credit Card
+1294,166,2025-11-21,Cash on Delivery
+1295,276,2025-11-21,Credit Card
+1296,39,2025-11-22,Bank Transfer
+1297,299,2025-11-22,Cash on Delivery
+1298,76,2025-11-22,Cash on Delivery
+1299,165,2025-11-22,Cash on Delivery
+1300,181,2025-11-22,PayPal
+1301,31,2025-11-22,PayPal
+1302,240,2025-11-22,Cash on Delivery
+1303,271,2025-11-22,Bank Transfer
+1304,67,2025-11-22,PayPal
+1305,97,2025-11-22,Credit Card
+1306,76,2025-11-22,Cash on Delivery
+1307,124,2025-11-22,Credit Card
+1308,61,2025-11-23,Credit Card
+1309,261,2025-11-23,Bank Transfer
+1310,190,2025-11-23,Credit Card
+1311,217,2025-11-23,PayPal
+1312,253,2025-11-23,Cash on Delivery
+1313,128,2025-11-23,Credit Card
+1314,137,2025-11-23,PayPal
+1315,142,2025-11-23,PayPal
+1316,105,2025-11-23,Bank Transfer
+1317,258,2025-11-23,Cash on Delivery
+1318,96,2025-11-23,Bank Transfer
+1319,88,2025-11-24,Credit Card
+1320,57,2025-11-24,Credit Card
+1321,117,2025-11-24,PayPal
+1322,172,2025-11-24,Cash on Delivery
+1323,7,2025-11-24,Bank Transfer
+1324,139,2025-11-24,Credit Card
+1325,255,2025-11-24,Credit Card
+1326,106,2025-11-24,Credit Card
+1327,279,2025-11-24,Cash on Delivery
+1328,201,2025-11-24,Cash on Delivery
+1329,63,2025-11-24,Cash on Delivery
+1330,77,2025-11-24,Bank Transfer
+1331,151,2025-11-25,Credit Card
+1332,3,2025-11-25,Cash on Delivery
+1333,146,2025-11-25,PayPal
+1334,74,2025-11-25,PayPal
+1335,198,2025-11-25,Cash on Delivery
+1336,297,2025-11-26,PayPal
+1337,103,2025-11-26,Bank Transfer
+1338,193,2025-11-26,Cash on Delivery
+1339,227,2025-11-26,Bank Transfer
+1340,237,2025-11-26,Credit Card
+1341,46,2025-11-27,PayPal
+1342,279,2025-11-27,Bank Transfer
+1343,65,2025-11-27,Cash on Delivery
+1344,29,2025-11-28,Bank Transfer
+1345,50,2025-11-28,Bank Transfer
+1346,265,2025-11-28,PayPal
+1347,249,2025-11-28,PayPal
+1348,79,2025-11-28,Credit Card
+1349,54,2025-11-29,Cash on Delivery
+1350,201,2025-11-29,Credit Card
+1351,248,2025-11-29,PayPal
+1352,64,2025-11-29,Cash on Delivery
+1353,124,2025-11-29,PayPal
+1354,253,2025-11-29,Bank Transfer
+1355,62,2025-11-30,Cash on Delivery
+1356,18,2025-11-30,Cash on Delivery
+1357,240,2025-11-30,Cash on Delivery
+1358,179,2025-11-30,Cash on Delivery
+1359,181,2025-11-30,Bank Transfer
+1360,193,2025-11-30,Cash on Delivery
+1361,133,2025-11-30,PayPal
+1362,16,2025-12-01,PayPal
+1363,244,2025-12-01,Bank Transfer
+1364,90,2025-12-01,Cash on Delivery
+1365,192,2025-12-01,Credit Card
+1366,69,2025-12-01,PayPal
+1367,116,2025-12-01,PayPal
+1368,299,2025-12-01,Credit Card
+1369,72,2025-12-01,Credit Card
+1370,271,2025-12-02,Cash on Delivery
+1371,181,2025-12-02,Bank Transfer
+1372,37,2025-12-02,Credit Card
+1373,256,2025-12-02,PayPal
+1374,170,2025-12-02,Credit Card
+1375,35,2025-12-02,PayPal
+1376,257,2025-12-02,Bank Transfer
+1377,16,2025-12-02,Credit Card
+1378,105,2025-12-03,Bank Transfer
+1379,38,2025-12-03,Credit Card
+1380,246,2025-12-03,PayPal
+1381,116,2025-12-03,Bank Transfer
+1382,195,2025-12-03,Credit Card
+1383,71,2025-12-03,Credit Card
+1384,119,2025-12-03,Credit Card
+1385,275,2025-12-03,Credit Card
+1386,30,2025-12-03,Credit Card
+1387,93,2025-12-03,Bank Transfer
+1388,126,2025-12-03,Bank Transfer
+1389,279,2025-12-04,PayPal
+1390,150,2025-12-04,PayPal
+1391,178,2025-12-04,Cash on Delivery
+1392,108,2025-12-04,Credit Card
+1393,59,2025-12-04,Credit Card
+1394,197,2025-12-05,Cash on Delivery
+1395,228,2025-12-05,Credit Card
+1396,273,2025-12-05,Credit Card
+1397,173,2025-12-05,Bank Transfer
+1398,223,2025-12-05,Cash on Delivery
+1399,148,2025-12-06,Cash on Delivery
+1400,122,2025-12-06,PayPal
+1401,44,2025-12-07,PayPal
+1402,186,2025-12-07,Bank Transfer
+1403,292,2025-12-07,Bank Transfer
+1404,19,2025-12-07,Bank Transfer
+1405,283,2025-12-07,Bank Transfer
+1406,133,2025-12-07,Bank Transfer
+1407,26,2025-12-07,PayPal
+1408,95,2025-12-07,Cash on Delivery
+1409,132,2025-12-07,Credit Card
+1410,58,2025-12-08,Credit Card
+1411,213,2025-12-08,Credit Card
+1412,192,2025-12-08,Cash on Delivery
+1413,77,2025-12-08,Credit Card
+1414,161,2025-12-08,Bank Transfer
+1415,196,2025-12-08,Credit Card
+1416,258,2025-12-08,Cash on Delivery
+1417,242,2025-12-08,Cash on Delivery
+1418,125,2025-12-08,Bank Transfer
+1419,228,2025-12-09,Cash on Delivery
+1420,248,2025-12-09,PayPal
+1421,71,2025-12-09,Bank Transfer
+1422,76,2025-12-09,Cash on Delivery
+1423,62,2025-12-09,Cash on Delivery
+1424,18,2025-12-09,Cash on Delivery
+1425,38,2025-12-09,PayPal
+1426,173,2025-12-09,Bank Transfer
+1427,230,2025-12-10,Cash on Delivery
+1428,261,2025-12-10,Credit Card
+1429,233,2025-12-10,Cash on Delivery
+1430,119,2025-12-10,Bank Transfer
+1431,147,2025-12-10,Bank Transfer
+1432,143,2025-12-10,Bank Transfer
+1433,85,2025-12-10,Credit Card
+1434,133,2025-12-10,Credit Card
+1435,106,2025-12-10,PayPal
+1436,277,2025-12-10,PayPal
+1437,190,2025-12-10,PayPal
+1438,233,2025-12-10,Bank Transfer
+1439,228,2025-12-11,Cash on Delivery
+1440,39,2025-12-11,Bank Transfer
+1441,263,2025-12-11,Credit Card
+1442,286,2025-12-11,Credit Card
+1443,193,2025-12-11,PayPal
+1444,96,2025-12-11,Cash on Delivery
+1445,2,2025-12-11,Cash on Delivery
+1446,107,2025-12-11,PayPal
+1447,195,2025-12-11,PayPal
+1448,251,2025-12-12,Cash on Delivery
+1449,148,2025-12-12,Cash on Delivery
+1450,59,2025-12-12,Bank Transfer
+1451,15,2025-12-12,Bank Transfer
+1452,134,2025-12-12,Bank Transfer
+1453,174,2025-12-12,Credit Card
+1454,106,2025-12-12,Credit Card
+1455,47,2025-12-12,Bank Transfer
+1456,186,2025-12-12,PayPal
+1457,83,2025-12-13,Bank Transfer
+1458,11,2025-12-13,Credit Card
+1459,18,2025-12-13,Bank Transfer
+1460,139,2025-12-14,Credit Card
+1461,213,2025-12-14,Credit Card
+1462,78,2025-12-14,Credit Card
+1463,141,2025-12-14,Cash on Delivery
+1464,193,2025-12-14,Bank Transfer
+1465,260,2025-12-14,PayPal
+1466,115,2025-12-14,Credit Card
+1467,171,2025-12-14,PayPal
+1468,87,2025-12-14,PayPal
+1469,291,2025-12-15,PayPal
+1470,130,2025-12-15,Cash on Delivery
+1471,209,2025-12-15,Credit Card
+1472,256,2025-12-15,Bank Transfer
+1473,285,2025-12-15,Credit Card
+1474,193,2025-12-15,PayPal
+1475,63,2025-12-15,PayPal
+1476,254,2025-12-15,PayPal
+1477,223,2025-12-15,Bank Transfer
+1478,73,2025-12-15,Bank Transfer
+1479,108,2025-12-16,Bank Transfer
+1480,163,2025-12-16,Cash on Delivery
+1481,160,2025-12-16,PayPal
+1482,170,2025-12-17,Credit Card
+1483,81,2025-12-17,Credit Card
+1484,141,2025-12-17,Bank Transfer
+1485,278,2025-12-17,PayPal
+1486,92,2025-12-18,Bank Transfer
+1487,197,2025-12-18,Bank Transfer
+1488,2,2025-12-18,PayPal
+1489,85,2025-12-18,Cash on Delivery
+1490,27,2025-12-18,PayPal
+1491,287,2025-12-18,Cash on Delivery
+1492,272,2025-12-18,Credit Card
+1493,224,2025-12-18,Cash on Delivery
+1494,13,2025-12-19,Bank Transfer
+1495,98,2025-12-19,Cash on Delivery
+1496,270,2025-12-19,PayPal
+1497,169,2025-12-19,Credit Card
+1498,141,2025-12-19,Cash on Delivery
+1499,233,2025-12-19,Cash on Delivery
+1500,20,2025-12-19,Bank Transfer
+1501,68,2025-12-20,Credit Card
+1502,143,2025-12-20,PayPal
+1503,87,2025-12-20,Bank Transfer
+1504,214,2025-12-20,Credit Card
+1505,76,2025-12-20,Bank Transfer
+1506,23,2025-12-21,Bank Transfer
+1507,2,2025-12-21,Bank Transfer
+1508,45,2025-12-21,Cash on Delivery
+1509,94,2025-12-21,Credit Card
+1510,192,2025-12-22,Cash on Delivery
+1511,158,2025-12-22,PayPal
+1512,92,2025-12-22,Bank Transfer
+1513,97,2025-12-22,Bank Transfer
+1514,136,2025-12-22,Credit Card
+1515,300,2025-12-22,Cash on Delivery
+1516,178,2025-12-23,Bank Transfer
+1517,138,2025-12-23,Credit Card
+1518,17,2025-12-23,Credit Card
+1519,166,2025-12-23,Bank Transfer
+1520,52,2025-12-24,PayPal
+1521,225,2025-12-24,Cash on Delivery
+1522,248,2025-12-24,Cash on Delivery
+1523,219,2025-12-25,Bank Transfer
+1524,102,2025-12-25,PayPal
+1525,159,2025-12-25,PayPal
+1526,103,2025-12-25,PayPal
+1527,47,2025-12-25,PayPal
+1528,245,2025-12-25,PayPal
+1529,193,2025-12-25,Cash on Delivery
+1530,205,2025-12-26,Bank Transfer
+1531,37,2025-12-26,Bank Transfer
+1532,189,2025-12-26,Bank Transfer
+1533,118,2025-12-27,PayPal
+1534,218,2025-12-27,PayPal
+1535,216,2025-12-27,PayPal
+1536,239,2025-12-27,Credit Card
+1537,164,2025-12-27,PayPal
+1538,218,2025-12-27,Bank Transfer
+1539,258,2025-12-27,Bank Transfer
+1540,197,2025-12-27,Credit Card
+1541,102,2025-12-27,Cash on Delivery
+1542,190,2025-12-27,Bank Transfer
+1543,151,2025-12-27,Bank Transfer
+1544,19,2025-12-27,Cash on Delivery
+1545,65,2025-12-27,PayPal
+1546,191,2025-12-28,Credit Card
+1547,263,2025-12-28,Credit Card
+1548,95,2025-12-28,Bank Transfer
+1549,99,2025-12-28,Bank Transfer
+1550,294,2025-12-28,Cash on Delivery
+1551,142,2025-12-29,Credit Card
+1552,213,2025-12-29,PayPal
+1553,116,2025-12-29,Credit Card
+1554,216,2025-12-29,Bank Transfer
+1555,78,2025-12-29,Cash on Delivery
+1556,293,2025-12-29,Credit Card
+1557,240,2025-12-30,Credit Card
+1558,181,2025-12-30,Cash on Delivery
+1559,68,2025-12-30,Cash on Delivery
+1560,112,2025-12-30,PayPal
+1561,92,2025-12-30,PayPal
+1562,164,2025-12-30,Bank Transfer
+1563,258,2025-12-31,Cash on Delivery
+1564,231,2025-12-31,PayPal
+1565,89,2026-01-01,Credit Card
+1566,258,2026-01-01,Credit Card
+1567,190,2026-01-01,Credit Card
+1568,242,2026-01-01,PayPal
+1569,228,2026-01-03,PayPal
+1570,170,2026-01-03,PayPal
+1571,17,2026-01-04,Cash on Delivery
+1572,13,2026-01-04,Cash on Delivery
+1573,226,2026-01-04,Cash on Delivery
+1574,297,2026-01-05,Credit Card
+1575,125,2026-01-05,Cash on Delivery
+1576,235,2026-01-05,Cash on Delivery
+1577,228,2026-01-05,Bank Transfer
+1578,190,2026-01-07,Bank Transfer
+1579,226,2026-01-07,Bank Transfer
+1580,150,2026-01-08,Cash on Delivery
+1581,76,2026-01-08,Credit Card
+1582,88,2026-01-08,Bank Transfer
+1583,192,2026-01-08,Cash on Delivery
+1584,116,2026-01-09,Bank Transfer
+1585,62,2026-01-09,PayPal
+1586,104,2026-01-10,Bank Transfer
+1587,169,2026-01-10,Credit Card
+1588,94,2026-01-11,PayPal
+1589,137,2026-01-11,Bank Transfer
+1590,33,2026-01-12,PayPal
+1591,245,2026-01-12,Cash on Delivery
+1592,164,2026-01-12,Credit Card
+1593,111,2026-01-13,Cash on Delivery
+1594,234,2026-01-13,Credit Card
+1595,169,2026-01-14,Cash on Delivery
+1596,141,2026-01-14,Bank Transfer
+1597,254,2026-01-14,PayPal
+1598,176,2026-01-15,PayPal
+1599,158,2026-01-15,Bank Transfer
+1600,108,2026-01-15,PayPal
+1601,81,2026-01-15,Bank Transfer
+1602,156,2026-01-15,Bank Transfer
+1603,231,2026-01-16,Bank Transfer
+1604,182,2026-01-16,PayPal
+1605,192,2026-01-16,Credit Card
+1606,111,2026-01-16,Cash on Delivery
+1607,24,2026-01-17,Cash on Delivery
+1608,176,2026-01-17,Bank Transfer
+1609,167,2026-01-17,Cash on Delivery
+1610,103,2026-01-17,Credit Card
+1611,12,2026-01-17,PayPal
+1612,185,2026-01-18,Cash on Delivery
+1613,236,2026-01-18,Bank Transfer
+1614,62,2026-01-19,Cash on Delivery
+1615,290,2026-01-19,Cash on Delivery
+1616,276,2026-01-19,Cash on Delivery
+1617,48,2026-01-20,Credit Card
+1618,98,2026-01-20,Credit Card
+1619,222,2026-01-21,Credit Card
+1620,166,2026-01-21,Cash on Delivery
+1621,273,2026-01-22,Cash on Delivery
+1622,79,2026-01-22,PayPal
+1623,14,2026-01-22,Credit Card
+1624,162,2026-01-22,PayPal
+1625,112,2026-01-23,Bank Transfer
+1626,64,2026-01-23,Cash on Delivery
+1627,195,2026-01-23,Credit Card
+1628,90,2026-01-23,Credit Card
+1629,184,2026-01-24,Bank Transfer
+1630,234,2026-01-24,Credit Card
+1631,205,2026-01-24,Credit Card
+1632,200,2026-01-25,Cash on Delivery
+1633,24,2026-01-25,PayPal
+1634,266,2026-01-25,PayPal
+1635,108,2026-01-26,Bank Transfer
+1636,266,2026-01-26,PayPal
+1637,255,2026-01-26,PayPal
+1638,15,2026-01-27,Cash on Delivery
+1639,209,2026-01-27,Credit Card
+1640,179,2026-01-27,PayPal
+1641,58,2026-01-28,Cash on Delivery
+1642,241,2026-01-28,Bank Transfer
+1643,50,2026-01-28,Cash on Delivery
+1644,49,2026-01-29,Cash on Delivery
+1645,155,2026-01-29,Bank Transfer
+1646,75,2026-01-29,Credit Card
+1647,83,2026-01-30,Cash on Delivery
+1648,296,2026-01-30,Cash on Delivery
+1649,264,2026-01-30,Bank Transfer
+1650,176,2026-01-31,Bank Transfer
+1651,14,2026-02-01,PayPal
+1652,152,2026-02-02,PayPal
+1653,94,2026-02-02,Cash on Delivery
+1654,102,2026-02-02,Bank Transfer
+1655,273,2026-02-03,Bank Transfer
+1656,82,2026-02-03,Credit Card
+1657,218,2026-02-05,PayPal
+1658,244,2026-02-05,Cash on Delivery
+1659,107,2026-02-06,Credit Card
+1660,72,2026-02-06,PayPal
+1661,37,2026-02-08,PayPal
+1662,228,2026-02-08,PayPal
+1663,269,2026-02-08,Credit Card
+1664,79,2026-02-08,Credit Card
+1665,219,2026-02-09,PayPal
+1666,186,2026-02-09,PayPal
+1667,261,2026-02-09,Bank Transfer
+1668,300,2026-02-09,Cash on Delivery
+1669,250,2026-02-09,Cash on Delivery
+1670,123,2026-02-09,Bank Transfer
+1671,205,2026-02-10,Cash on Delivery
+1672,93,2026-02-10,Credit Card
+1673,184,2026-02-10,Bank Transfer
+1674,135,2026-02-11,PayPal
+1675,206,2026-02-11,Bank Transfer
+1676,117,2026-02-12,Bank Transfer
+1677,255,2026-02-13,PayPal
+1678,166,2026-02-14,Credit Card
+1679,159,2026-02-14,Bank Transfer
+1680,48,2026-02-14,Credit Card
+1681,151,2026-02-16,Credit Card
+1682,141,2026-02-16,Credit Card
+1683,125,2026-02-16,Credit Card
+1684,298,2026-02-17,Cash on Delivery
+1685,121,2026-02-17,Bank Transfer
+1686,260,2026-02-18,Cash on Delivery
+1687,239,2026-02-18,Bank Transfer
+1688,225,2026-02-19,Cash on Delivery
+1689,245,2026-02-19,PayPal
+1690,292,2026-02-20,Bank Transfer
+1691,252,2026-02-20,Cash on Delivery
+1692,276,2026-02-20,Bank Transfer
+1693,162,2026-02-20,Credit Card
+1694,62,2026-02-20,Credit Card
+1695,83,2026-02-21,PayPal
+1696,16,2026-02-21,Cash on Delivery
+1697,49,2026-02-21,Cash on Delivery
+1698,160,2026-02-21,Bank Transfer
+1699,103,2026-02-22,PayPal
+1700,132,2026-02-22,Credit Card
+1701,192,2026-02-22,Credit Card
+1702,168,2026-02-22,Cash on Delivery
+1703,256,2026-02-23,PayPal
+1704,192,2026-02-23,PayPal
+1705,20,2026-02-23,Credit Card
+1706,99,2026-02-24,PayPal
+1707,284,2026-02-24,Credit Card
+1708,207,2026-02-24,Credit Card
+1709,47,2026-02-25,Bank Transfer
+1710,102,2026-02-25,Bank Transfer
+1711,288,2026-02-25,Cash on Delivery
+1712,293,2026-02-26,PayPal
+1713,198,2026-02-26,PayPal
+1714,92,2026-02-26,Bank Transfer
+1715,235,2026-02-26,PayPal
+1716,254,2026-02-27,PayPal
+1717,106,2026-02-27,Credit Card
+1718,206,2026-02-28,Credit Card
+1719,133,2026-02-28,Cash on Delivery
+1720,213,2026-02-28,Cash on Delivery
+1721,22,2026-03-01,Cash on Delivery
+1722,59,2026-03-01,Credit Card
+1723,132,2026-03-02,Cash on Delivery
+1724,203,2026-03-03,PayPal
+1725,103,2026-03-03,PayPal
+1726,56,2026-03-03,Credit Card
+1727,35,2026-03-03,PayPal
+1728,258,2026-03-03,PayPal
+1729,8,2026-03-03,PayPal
+1730,201,2026-03-03,Cash on Delivery
+1731,95,2026-03-03,PayPal
+1732,148,2026-03-04,PayPal
+1733,34,2026-03-04,Cash on Delivery
+1734,165,2026-03-04,Bank Transfer
+1735,120,2026-03-04,Credit Card
+1736,289,2026-03-04,Credit Card
+1737,293,2026-03-05,Cash on Delivery
+1738,233,2026-03-06,Cash on Delivery
+1739,74,2026-03-06,Bank Transfer
+1740,11,2026-03-07,Cash on Delivery
+1741,206,2026-03-07,PayPal
+1742,187,2026-03-08,Bank Transfer
+1743,112,2026-03-08,PayPal
+1744,238,2026-03-09,Cash on Delivery
+1745,56,2026-03-09,Cash on Delivery
+1746,173,2026-03-09,PayPal
+1747,89,2026-03-09,Bank Transfer
+1748,126,2026-03-10,PayPal
+1749,11,2026-03-10,Credit Card
+1750,161,2026-03-10,Bank Transfer
+1751,34,2026-03-10,Bank Transfer
+1752,156,2026-03-10,Credit Card
+1753,273,2026-03-11,Cash on Delivery
+1754,128,2026-03-11,Credit Card
+1755,196,2026-03-11,Cash on Delivery
+1756,293,2026-03-11,PayPal
+1757,36,2026-03-11,PayPal
+1758,101,2026-03-12,Bank Transfer
+1759,214,2026-03-12,PayPal
+1760,251,2026-03-12,Bank Transfer
+1761,135,2026-03-12,Cash on Delivery
+1762,17,2026-03-12,PayPal
+1763,10,2026-03-12,Bank Transfer
+1764,263,2026-03-12,Cash on Delivery
+1765,145,2026-03-13,Bank Transfer
+1766,164,2026-03-13,Credit Card
+1767,125,2026-03-13,Credit Card
+1768,122,2026-03-13,Credit Card
+1769,175,2026-03-13,Credit Card
+1770,55,2026-03-13,Credit Card
+1771,103,2026-03-13,Credit Card
+1772,108,2026-03-14,Credit Card
+1773,272,2026-03-15,PayPal
+1774,32,2026-03-15,Cash on Delivery
+1775,102,2026-03-15,Bank Transfer
+1776,39,2026-03-15,PayPal
+1777,203,2026-03-15,Bank Transfer
+1778,129,2026-03-16,Bank Transfer
+1779,177,2026-03-17,Credit Card
+1780,186,2026-03-17,Credit Card
+1781,256,2026-03-17,Bank Transfer
+1782,237,2026-03-18,Bank Transfer
+1783,163,2026-03-18,Cash on Delivery
+1784,89,2026-03-18,PayPal
+1785,242,2026-03-19,PayPal
+1786,156,2026-03-19,Bank Transfer
+1787,82,2026-03-21,Cash on Delivery
+1788,35,2026-03-21,Bank Transfer
+1789,252,2026-03-21,Credit Card
+1790,63,2026-03-21,PayPal
+1791,243,2026-03-21,Credit Card
+1792,168,2026-03-22,PayPal
+1793,170,2026-03-22,PayPal
+1794,122,2026-03-23,PayPal
+1795,165,2026-03-23,Credit Card
+1796,142,2026-03-23,PayPal
+1797,168,2026-03-23,Bank Transfer
+1798,97,2026-03-24,Credit Card
+1799,128,2026-03-24,Cash on Delivery
+1800,15,2026-03-24,Cash on Delivery
+1801,76,2026-03-24,Cash on Delivery
+1802,142,2026-03-24,PayPal
+1803,168,2026-03-25,Cash on Delivery
+1804,223,2026-03-25,Bank Transfer
+1805,292,2026-03-25,Credit Card
+1806,255,2026-03-25,Credit Card
+1807,53,2026-03-25,PayPal
+1808,174,2026-03-25,Credit Card
+1809,214,2026-03-25,Cash on Delivery
+1810,134,2026-03-26,PayPal
+1811,27,2026-03-26,PayPal
+1812,199,2026-03-26,Cash on Delivery
+1813,253,2026-03-26,Credit Card
+1814,299,2026-03-26,Cash on Delivery
+1815,298,2026-03-27,Bank Transfer
+1816,4,2026-03-27,Bank Transfer
+1817,132,2026-03-27,Bank Transfer
+1818,147,2026-03-27,Cash on Delivery
+1819,263,2026-03-27,Cash on Delivery
+1820,55,2026-03-27,PayPal
+1821,185,2026-03-28,Cash on Delivery
+1822,291,2026-03-28,Bank Transfer
+1823,111,2026-03-28,PayPal
+1824,201,2026-03-28,PayPal
+1825,1,2026-03-28,Credit Card
+1826,1,2026-03-28,Bank Transfer
+1827,98,2026-03-29,Cash on Delivery
+1828,135,2026-03-30,Cash on Delivery
+1829,90,2026-03-30,Credit Card
+1830,234,2026-03-30,Bank Transfer
+1831,111,2026-03-30,Credit Card
+1832,90,2026-03-30,Credit Card
+1833,144,2026-03-31,Bank Transfer
+1834,1,2026-03-31,Credit Card
+1835,242,2026-04-01,PayPal
+1836,165,2026-04-01,Bank Transfer
+1837,254,2026-04-02,Cash on Delivery
+1838,184,2026-04-02,Cash on Delivery
+1839,82,2026-04-03,PayPal
+1840,58,2026-04-04,Credit Card
+1841,131,2026-04-04,PayPal
+1842,192,2026-04-05,Cash on Delivery
+1843,80,2026-04-05,PayPal
+1844,254,2026-04-05,PayPal
+1845,124,2026-04-05,Cash on Delivery
+1846,9,2026-04-05,Credit Card
+1847,232,2026-04-05,Credit Card
+1848,192,2026-04-06,PayPal
+1849,22,2026-04-06,Cash on Delivery
+1850,180,2026-04-06,Credit Card
+1851,180,2026-04-06,Cash on Delivery
+1852,250,2026-04-06,Credit Card
+1853,124,2026-04-06,Cash on Delivery
+1854,232,2026-04-07,PayPal
+1855,36,2026-04-08,PayPal
+1856,61,2026-04-08,Cash on Delivery
+1857,57,2026-04-09,PayPal
+1858,249,2026-04-09,PayPal
+1859,193,2026-04-09,Credit Card
+1860,228,2026-04-10,Credit Card
+1861,68,2026-04-10,Credit Card
+1862,55,2026-04-10,Cash on Delivery
+1863,135,2026-04-10,Bank Transfer
+1864,293,2026-04-10,PayPal
+1865,95,2026-04-11,Cash on Delivery
+1866,119,2026-04-12,PayPal
+1867,191,2026-04-12,Credit Card
+1868,137,2026-04-12,Credit Card
+1869,110,2026-04-13,Credit Card
+1870,75,2026-04-13,PayPal
+1871,38,2026-04-14,PayPal
+1872,116,2026-04-14,Bank Transfer
+1873,116,2026-04-15,PayPal
+1874,148,2026-04-16,Cash on Delivery
+1875,16,2026-04-16,Cash on Delivery
+1876,75,2026-04-16,Credit Card
+1877,168,2026-04-16,Bank Transfer
+1878,294,2026-04-16,PayPal
+1879,138,2026-04-17,Bank Transfer
+1880,290,2026-04-17,PayPal
+1881,136,2026-04-18,Cash on Delivery
+1882,98,2026-04-18,Bank Transfer
+1883,127,2026-04-19,PayPal
+1884,248,2026-04-19,Bank Transfer
+1885,193,2026-04-19,Cash on Delivery
+1886,254,2026-04-21,Cash on Delivery
+1887,219,2026-04-21,Cash on Delivery
+1888,199,2026-04-21,Bank Transfer
+1889,63,2026-04-21,Bank Transfer
+1890,143,2026-04-22,Credit Card
+1891,291,2026-04-22,Credit Card
+1892,146,2026-04-23,Cash on Delivery
+1893,137,2026-04-23,Bank Transfer
+1894,163,2026-04-23,PayPal
+1895,9,2026-04-23,PayPal
+1896,139,2026-04-23,Cash on Delivery
+1897,209,2026-04-23,PayPal
+1898,113,2026-04-23,Bank Transfer
+1899,158,2026-04-24,Cash on Delivery
+1900,77,2026-04-24,Cash on Delivery
+1901,176,2026-04-24,Bank Transfer
+1902,106,2026-04-25,Bank Transfer
+1903,87,2026-04-26,Cash on Delivery
+1904,119,2026-04-27,Cash on Delivery
+1905,293,2026-04-27,Bank Transfer
+1906,46,2026-04-27,Cash on Delivery
+1907,81,2026-04-28,PayPal
+1908,272,2026-04-28,PayPal
+1909,25,2026-04-28,PayPal
+1910,48,2026-04-28,Credit Card
+1911,73,2026-04-28,Cash on Delivery
+1912,35,2026-04-28,PayPal
+1913,294,2026-04-28,PayPal
+1914,40,2026-04-29,Credit Card
+1915,274,2026-04-29,Credit Card
+1916,126,2026-04-29,Credit Card
+1917,259,2026-04-29,Credit Card
+1918,189,2026-04-30,Bank Transfer
+1919,22,2026-04-30,Credit Card
+1920,269,2026-05-01,Cash on Delivery
+1921,209,2026-05-01,PayPal
+1922,212,2026-05-02,Cash on Delivery
+1923,223,2026-05-02,PayPal
+1924,9,2026-05-02,PayPal
+1925,126,2026-05-03,PayPal
+1926,28,2026-05-03,Bank Transfer
+1927,283,2026-05-03,Cash on Delivery
+1928,181,2026-05-03,Bank Transfer
+1929,52,2026-05-03,PayPal
+1930,13,2026-05-03,Cash on Delivery
+1931,27,2026-05-03,Credit Card
+1932,35,2026-05-04,PayPal
+1933,48,2026-05-04,Cash on Delivery
+1934,69,2026-05-04,PayPal
+1935,108,2026-05-04,Credit Card
+1936,136,2026-05-04,Cash on Delivery
+1937,85,2026-05-04,Cash on Delivery
+1938,176,2026-05-04,Bank Transfer
+1939,267,2026-05-05,Bank Transfer
+1940,140,2026-05-05,Bank Transfer
+1941,76,2026-05-07,PayPal
+1942,278,2026-05-07,Bank Transfer
+1943,84,2026-05-07,Cash on Delivery
+1944,30,2026-05-07,Cash on Delivery
+1945,121,2026-05-08,Cash on Delivery
+1946,85,2026-05-08,Bank Transfer
+1947,43,2026-05-09,Credit Card
+1948,78,2026-05-09,Credit Card
+1949,17,2026-05-09,PayPal
+1950,21,2026-05-09,PayPal
+1951,1,2026-05-10,PayPal
+1952,150,2026-05-10,Credit Card
+1953,264,2026-05-10,Credit Card
+1954,184,2026-05-11,Bank Transfer
+1955,168,2026-05-11,PayPal
+1956,61,2026-05-13,PayPal
+1957,77,2026-05-13,Credit Card
+1958,247,2026-05-13,Cash on Delivery
+1959,18,2026-05-13,Bank Transfer
+1960,26,2026-05-13,Credit Card
+1961,231,2026-05-13,PayPal
+1962,4,2026-05-14,PayPal
+1963,72,2026-05-14,PayPal
+1964,176,2026-05-14,Bank Transfer
+1965,76,2026-05-14,Bank Transfer
+1966,223,2026-05-14,Credit Card
+1967,33,2026-05-15,Cash on Delivery
+1968,136,2026-05-15,Bank Transfer
+1969,131,2026-05-16,Cash on Delivery
+1970,123,2026-05-16,Cash on Delivery
+1971,39,2026-05-16,Bank Transfer
+1972,298,2026-05-16,PayPal
+1973,91,2026-05-16,PayPal
+1974,246,2026-05-17,Credit Card
+1975,87,2026-05-17,Bank Transfer
+1976,148,2026-05-17,Bank Transfer
+1977,63,2026-05-17,Credit Card
+1978,59,2026-05-17,Cash on Delivery
+1979,63,2026-05-17,Cash on Delivery
+1980,129,2026-05-18,Credit Card
+1981,75,2026-05-18,Bank Transfer
+1982,246,2026-05-18,Bank Transfer
+1983,222,2026-05-18,Credit Card
+1984,254,2026-05-18,Cash on Delivery
+1985,191,2026-05-19,Bank Transfer
+1986,267,2026-05-19,Credit Card
+1987,62,2026-05-19,Credit Card
+1988,55,2026-05-19,Credit Card
+1989,144,2026-05-19,Bank Transfer
+1990,14,2026-05-20,Bank Transfer
+1991,52,2026-05-20,Bank Transfer
+1992,171,2026-05-20,Bank Transfer
+1993,109,2026-05-20,Credit Card
+1994,41,2026-05-21,Bank Transfer
+1995,48,2026-05-21,Bank Transfer
+1996,3,2026-05-21,Credit Card
+1997,288,2026-05-21,PayPal
+1998,54,2026-05-23,Credit Card
+1999,3,2026-05-23,Bank Transfer
+2000,221,2026-05-23,PayPal
+2001,297,2026-05-23,Bank Transfer
+2002,255,2026-05-23,Credit Card
+2003,98,2026-05-24,Bank Transfer
+2004,128,2026-05-24,PayPal
+2005,24,2026-05-24,Credit Card
+2006,8,2026-05-24,Cash on Delivery
+2007,229,2026-05-24,PayPal
+2008,167,2026-05-24,Cash on Delivery
+2009,181,2026-05-24,PayPal
+2010,130,2026-05-24,Credit Card
+2011,73,2026-05-26,Bank Transfer
+2012,34,2026-05-26,Cash on Delivery
+2013,245,2026-05-26,Cash on Delivery
+2014,121,2026-05-26,Cash on Delivery
+2015,268,2026-05-26,Bank Transfer
+2016,159,2026-05-26,Cash on Delivery
+2017,145,2026-05-27,Bank Transfer
+2018,295,2026-05-27,PayPal
+2019,1,2026-05-27,Cash on Delivery
+2020,129,2026-05-27,Bank Transfer
+2021,289,2026-05-28,Bank Transfer
+2022,101,2026-05-28,PayPal
+2023,171,2026-05-28,Cash on Delivery
+2024,119,2026-05-29,Cash on Delivery
+2025,212,2026-05-29,Credit Card
+2026,226,2026-05-29,PayPal
+2027,50,2026-05-29,Credit Card
+2028,231,2026-05-29,PayPal
+2029,61,2026-05-29,Credit Card
+2030,142,2026-05-29,PayPal
+2031,211,2026-05-30,Bank Transfer
+2032,299,2026-05-30,PayPal
+2033,285,2026-05-30,PayPal
+2034,293,2026-05-30,Credit Card
+2035,108,2026-05-30,PayPal
+2036,116,2026-05-30,PayPal
+2037,154,2026-05-31,Cash on Delivery
+2038,194,2026-06-01,Credit Card
+2039,216,2026-06-01,Credit Card
+2040,109,2026-06-01,Credit Card
+2041,86,2026-06-01,Bank Transfer
+2042,230,2026-06-01,Cash on Delivery
+2043,134,2026-06-01,PayPal
+2044,239,2026-06-02,Credit Card
+2045,28,2026-06-02,PayPal
+2046,203,2026-06-02,PayPal
+2047,276,2026-06-03,PayPal
+2048,279,2026-06-03,Credit Card
+2049,276,2026-06-03,Credit Card
+2050,219,2026-06-03,Cash on Delivery
+2051,76,2026-06-03,Cash on Delivery
+2052,42,2026-06-03,Bank Transfer
+2053,13,2026-06-03,Credit Card
+2054,300,2026-06-04,Credit Card
+2055,247,2026-06-04,Credit Card
+2056,161,2026-06-04,Cash on Delivery
+2057,150,2026-06-04,Bank Transfer
+2058,148,2026-06-06,Cash on Delivery
+2059,148,2026-06-06,Credit Card
+2060,14,2026-06-07,Credit Card
+2061,175,2026-06-08,Credit Card
+2062,194,2026-06-08,Credit Card
+2063,117,2026-06-08,Bank Transfer
+2064,193,2026-06-08,Credit Card
+2065,28,2026-06-08,Cash on Delivery
+2066,286,2026-06-09,Cash on Delivery
+2067,34,2026-06-09,Credit Card
+2068,3,2026-06-10,Bank Transfer
+2069,265,2026-06-10,PayPal
+2070,80,2026-06-10,Credit Card
+2071,88,2026-06-10,Bank Transfer
+2072,221,2026-06-10,PayPal
+2073,43,2026-06-10,Cash on Delivery
+2074,200,2026-06-10,PayPal
+2075,118,2026-06-11,Bank Transfer
+2076,158,2026-06-12,Cash on Delivery
+2077,116,2026-06-12,Credit Card
+2078,142,2026-06-13,Bank Transfer
+2079,20,2026-06-13,Bank Transfer
+2080,182,2026-06-14,PayPal
+2081,73,2026-06-14,Credit Card
+2082,233,2026-06-14,Cash on Delivery
+2083,102,2026-06-14,PayPal
+2084,253,2026-06-15,PayPal
+2085,21,2026-06-15,Cash on Delivery
+2086,43,2026-06-15,Cash on Delivery
+2087,269,2026-06-15,Credit Card
+2088,14,2026-06-15,Credit Card
+2089,269,2026-06-16,Credit Card
+2090,255,2026-06-16,Bank Transfer
+2091,110,2026-06-16,Cash on Delivery
+2092,37,2026-06-16,Credit Card
+2093,272,2026-06-17,Cash on Delivery
+2094,81,2026-06-17,PayPal
+2095,172,2026-06-17,Bank Transfer
+2096,209,2026-06-17,Credit Card
+2097,24,2026-06-18,Credit Card
+2098,219,2026-06-18,Credit Card
+2099,267,2026-06-18,PayPal
+2100,234,2026-06-18,Credit Card
+2101,175,2026-06-18,Bank Transfer
+2102,282,2026-06-19,PayPal
+2103,108,2026-06-19,Bank Transfer
+2104,3,2026-06-19,Cash on Delivery
+2105,271,2026-06-20,PayPal
+2106,53,2026-06-20,Bank Transfer
+2107,34,2026-06-20,Bank Transfer
+2108,85,2026-06-20,Cash on Delivery
+2109,234,2026-06-20,Credit Card
+2110,128,2026-06-20,PayPal
+2111,100,2026-06-23,PayPal
+2112,73,2026-06-23,Cash on Delivery
+2113,235,2026-06-24,Cash on Delivery
+2114,90,2026-06-24,PayPal
+2115,167,2026-06-24,Bank Transfer
+2116,146,2026-06-24,Credit Card
+2117,223,2026-06-24,Bank Transfer
+2118,208,2026-06-25,Bank Transfer
+2119,282,2026-06-25,Cash on Delivery
+2120,219,2026-06-25,Credit Card
+2121,293,2026-06-25,Bank Transfer
+2122,137,2026-06-25,Cash on Delivery
+2123,140,2026-06-25,Credit Card
+2124,264,2026-06-26,Cash on Delivery
+2125,42,2026-06-26,PayPal
+2126,143,2026-06-26,Credit Card
+2127,209,2026-06-26,PayPal
+2128,26,2026-06-27,Bank Transfer
+2129,254,2026-06-27,Cash on Delivery
+2130,211,2026-06-27,PayPal
+2131,243,2026-06-28,Cash on Delivery
+2132,35,2026-06-28,Bank Transfer
+2133,274,2026-06-28,Bank Transfer
+2134,104,2026-06-29,Cash on Delivery
+2135,177,2026-06-30,Cash on Delivery
+2136,41,2026-06-30,Cash on Delivery
+2137,53,2026-06-30,Credit Card
+2138,217,2026-07-01,PayPal
+2139,193,2026-07-01,Credit Card
+2140,26,2026-07-02,PayPal
+2141,49,2026-07-02,Cash on Delivery
+2142,53,2026-07-02,Cash on Delivery
+2143,39,2026-07-03,Credit Card
+2144,275,2026-07-03,PayPal
+2145,134,2026-07-03,Cash on Delivery
+2146,225,2026-07-03,PayPal
+2147,15,2026-07-03,Bank Transfer
+2148,279,2026-07-05,Cash on Delivery
+2149,208,2026-07-05,PayPal
+2150,193,2026-07-05,PayPal
+2151,93,2026-07-05,PayPal
+2152,230,2026-07-06,Credit Card
+2153,38,2026-07-06,PayPal
+2154,274,2026-07-06,Bank Transfer
+2155,148,2026-07-06,Credit Card
+2156,118,2026-07-06,Cash on Delivery
+2157,173,2026-07-07,Credit Card
+2158,232,2026-07-07,Cash on Delivery
+2159,47,2026-07-07,Bank Transfer
+2160,200,2026-07-07,Cash on Delivery
+2161,195,2026-07-08,Credit Card
+2162,254,2026-07-08,Cash on Delivery
+2163,67,2026-07-08,Bank Transfer
+2164,163,2026-07-08,Credit Card
+2165,185,2026-07-08,Cash on Delivery
+2166,64,2026-07-08,PayPal
+2167,129,2026-07-09,PayPal
+2168,96,2026-07-09,PayPal
+2169,201,2026-07-09,PayPal
+2170,168,2026-07-10,PayPal
+2171,295,2026-07-10,PayPal
+2172,115,2026-07-11,Credit Card
+2173,167,2026-07-11,Credit Card
+2174,4,2026-07-11,PayPal
+2175,58,2026-07-11,Cash on Delivery
+2176,187,2026-07-12,PayPal
+2177,55,2026-07-12,PayPal
+2178,244,2026-07-12,Credit Card
+2179,9,2026-07-12,Bank Transfer
+2180,45,2026-07-13,Credit Card
+2181,269,2026-07-13,Cash on Delivery
+2182,245,2026-07-13,Credit Card
+2183,84,2026-07-14,PayPal
+2184,299,2026-07-14,Cash on Delivery
+2185,262,2026-07-14,Bank Transfer
+2186,163,2026-07-14,Bank Transfer
+2187,61,2026-07-14,Credit Card
+2188,118,2026-07-15,PayPal
+2189,60,2026-07-15,Bank Transfer
+2190,218,2026-07-16,PayPal
+2191,146,2026-07-16,Cash on Delivery
+2192,230,2026-07-16,Cash on Delivery
+2193,264,2026-07-16,PayPal
+2194,279,2026-07-16,Credit Card
+2195,74,2026-07-17,Credit Card
+2196,267,2026-07-17,PayPal
+2197,273,2026-07-17,PayPal
+2198,246,2026-07-17,Cash on Delivery
+2199,293,2026-07-18,Credit Card
+2200,284,2026-07-18,PayPal
+2201,282,2026-07-18,PayPal
+2202,227,2026-07-18,PayPal
+2203,80,2026-07-19,PayPal
+2204,121,2026-07-19,PayPal
+2205,296,2026-07-19,PayPal
+2206,238,2026-07-19,Cash on Delivery
+2207,134,2026-07-20,Bank Transfer
+2208,225,2026-07-20,Credit Card
+2209,83,2026-07-20,Credit Card
+2210,58,2026-07-20,PayPal
+2211,77,2026-07-20,Credit Card
+2212,204,2026-07-20,Credit Card
+2213,284,2026-07-21,Cash on Delivery
+2214,95,2026-07-21,PayPal
+2215,42,2026-07-21,Bank Transfer
+2216,108,2026-07-22,Credit Card
+2217,296,2026-07-23,PayPal
+2218,142,2026-07-23,PayPal
+2219,3,2026-07-23,Cash on Delivery
+2220,75,2026-07-23,Cash on Delivery
+2221,78,2026-07-23,Credit Card
+2222,239,2026-07-23,PayPal
+2223,46,2026-07-23,Credit Card
+2224,22,2026-07-24,Credit Card
+2225,176,2026-07-24,Cash on Delivery
+2226,151,2026-07-24,PayPal
+2227,267,2026-07-24,Credit Card
+2228,47,2026-07-24,Bank Transfer
+2229,269,2026-07-24,PayPal
+2230,147,2026-07-24,Cash on Delivery
+2231,180,2026-07-25,Cash on Delivery
+2232,110,2026-07-25,Bank Transfer
+2233,9,2026-07-25,Credit Card
+2234,98,2026-07-25,Cash on Delivery
+2235,109,2026-07-25,Credit Card
+2236,247,2026-07-25,Credit Card
+2237,32,2026-07-26,Cash on Delivery
+2238,12,2026-07-26,Cash on Delivery
+2239,176,2026-07-26,Bank Transfer
+2240,17,2026-07-27,PayPal
+2241,186,2026-07-27,Cash on Delivery
+2242,34,2026-07-27,Bank Transfer
+2243,127,2026-07-27,Bank Transfer
+2244,285,2026-07-27,Credit Card
+2245,212,2026-07-28,PayPal
+2246,142,2026-07-28,Credit Card
+2247,188,2026-07-28,Cash on Delivery
+2248,16,2026-07-28,Credit Card
+2249,22,2026-07-29,Cash on Delivery
+2250,148,2026-07-29,Bank Transfer
+2251,101,2026-07-29,Credit Card
+2252,94,2026-07-29,Bank Transfer
+2253,288,2026-07-30,Credit Card
+2254,81,2026-07-30,Cash on Delivery
+2255,33,2026-07-31,PayPal
+2256,30,2026-07-31,Bank Transfer
+2257,26,2026-07-31,Cash on Delivery
+2258,121,2026-07-31,Credit Card
+2259,257,2026-08-01,Credit Card
+2260,253,2026-08-01,PayPal
+2261,225,2026-08-01,Credit Card
+2262,51,2026-08-01,PayPal
+2263,246,2026-08-02,Bank Transfer
+2264,94,2026-08-02,PayPal
+2265,136,2026-08-02,PayPal
+2266,88,2026-08-03,Credit Card
+2267,82,2026-08-03,Credit Card
+2268,293,2026-08-03,Cash on Delivery
+2269,276,2026-08-03,Bank Transfer
+2270,205,2026-08-03,Bank Transfer
+2271,268,2026-08-04,PayPal
+2272,243,2026-08-05,Bank Transfer
+2273,207,2026-08-05,Credit Card
+2274,256,2026-08-05,Bank Transfer
+2275,259,2026-08-06,PayPal
+2276,182,2026-08-06,PayPal
+2277,298,2026-08-06,Cash on Delivery
+2278,23,2026-08-06,Cash on Delivery
+2279,194,2026-08-07,Bank Transfer
+2280,298,2026-08-07,Cash on Delivery
+2281,216,2026-08-08,Bank Transfer
+2282,137,2026-08-08,Cash on Delivery
+2283,174,2026-08-08,Credit Card
+2284,294,2026-08-09,PayPal
+2285,22,2026-08-09,Cash on Delivery
+2286,270,2026-08-09,Cash on Delivery
+2287,33,2026-08-10,Credit Card
+2288,84,2026-08-10,PayPal
+2289,128,2026-08-10,Credit Card
+2290,85,2026-08-11,Bank Transfer
+2291,50,2026-08-11,Cash on Delivery
+2292,291,2026-08-11,Cash on Delivery
+2293,133,2026-08-11,Credit Card
+2294,140,2026-08-13,Credit Card
+2295,202,2026-08-13,Cash on Delivery
+2296,298,2026-08-13,Cash on Delivery
+2297,134,2026-08-13,Bank Transfer
+2298,70,2026-08-14,PayPal
+2299,185,2026-08-14,PayPal
+2300,32,2026-08-14,PayPal
+2301,29,2026-08-15,Cash on Delivery
+2302,272,2026-08-15,Bank Transfer
+2303,141,2026-08-16,Cash on Delivery
+2304,160,2026-08-16,Bank Transfer
+2305,231,2026-08-16,Bank Transfer
+2306,190,2026-08-17,Bank Transfer
+2307,56,2026-08-17,Cash on Delivery
+2308,83,2026-08-17,PayPal
+2309,151,2026-08-17,PayPal
+2310,162,2026-08-17,Credit Card
+2311,258,2026-08-17,Bank Transfer
+2312,265,2026-08-18,Cash on Delivery
+2313,184,2026-08-18,Cash on Delivery
+2314,70,2026-08-18,Cash on Delivery
+2315,85,2026-08-18,Credit Card
+2316,176,2026-08-18,PayPal
+2317,284,2026-08-18,Bank Transfer
+2318,286,2026-08-19,PayPal
+2319,220,2026-08-19,Bank Transfer
+2320,101,2026-08-19,Credit Card
+2321,79,2026-08-20,Cash on Delivery
+2322,231,2026-08-20,Cash on Delivery
+2323,16,2026-08-20,PayPal
+2324,35,2026-08-20,Cash on Delivery
+2325,118,2026-08-21,Bank Transfer
+2326,118,2026-08-21,Bank Transfer
+2327,264,2026-08-21,Credit Card
+2328,89,2026-08-21,Bank Transfer
+2329,28,2026-08-21,PayPal
+2330,231,2026-08-21,Credit Card
+2331,124,2026-08-22,Credit Card
+2332,131,2026-08-22,Cash on Delivery
+2333,247,2026-08-22,PayPal
+2334,19,2026-08-22,Credit Card
+2335,122,2026-08-23,Credit Card
+2336,16,2026-08-24,Cash on Delivery
+2337,264,2026-08-24,Credit Card
+2338,60,2026-08-24,Credit Card
+2339,33,2026-08-24,Cash on Delivery
+2340,198,2026-08-25,Credit Card
+2341,152,2026-08-25,PayPal
+2342,149,2026-08-25,Bank Transfer
+2343,25,2026-08-25,Cash on Delivery
+2344,159,2026-08-25,Cash on Delivery
+2345,235,2026-08-25,Cash on Delivery
+2346,195,2026-08-26,Cash on Delivery
+2347,24,2026-08-26,Cash on Delivery
+2348,45,2026-08-27,Credit Card
+2349,166,2026-08-27,Credit Card
+2350,8,2026-08-27,Bank Transfer
+2351,284,2026-08-27,PayPal
+2352,236,2026-08-27,Credit Card
+2353,267,2026-08-28,Credit Card
+2354,190,2026-08-28,Cash on Delivery
+2355,233,2026-08-28,Cash on Delivery
+2356,45,2026-08-29,PayPal
+2357,195,2026-08-29,Credit Card
+2358,38,2026-08-29,Cash on Delivery
+2359,149,2026-08-29,Credit Card
+2360,95,2026-08-30,Credit Card
+2361,75,2026-08-30,Bank Transfer
+2362,207,2026-08-30,PayPal
+2363,39,2026-08-30,Cash on Delivery
+2364,68,2026-08-31,Credit Card
+2365,223,2026-08-31,PayPal
+2366,65,2026-08-31,Bank Transfer
+2367,176,2026-09-01,Cash on Delivery
+2368,241,2026-09-01,PayPal
+2369,267,2026-09-02,PayPal
+2370,47,2026-09-02,PayPal
+2371,31,2026-09-02,Bank Transfer
+2372,295,2026-09-02,Bank Transfer
+2373,238,2026-09-03,Credit Card
+2374,219,2026-09-03,Credit Card
+2375,117,2026-09-03,Cash on Delivery
+2376,103,2026-09-03,Credit Card
+2377,8,2026-09-04,Credit Card
+2378,168,2026-09-04,Bank Transfer
+2379,240,2026-09-04,Cash on Delivery
+2380,132,2026-09-04,Bank Transfer
+2381,243,2026-09-05,PayPal
+2382,288,2026-09-06,Cash on Delivery
+2383,152,2026-09-06,PayPal
+2384,216,2026-09-06,Credit Card
+2385,281,2026-09-07,PayPal
+2386,91,2026-09-07,Bank Transfer
+2387,71,2026-09-07,Credit Card
+2388,202,2026-09-07,Bank Transfer
+2389,290,2026-09-07,PayPal
+2390,167,2026-09-08,Credit Card
+2391,15,2026-09-08,Credit Card
+2392,260,2026-09-09,Cash on Delivery
+2393,73,2026-09-09,Bank Transfer
+2394,87,2026-09-09,Credit Card
+2395,70,2026-09-10,PayPal
+2396,41,2026-09-10,Bank Transfer
+2397,94,2026-09-10,Bank Transfer
+2398,145,2026-09-10,Credit Card
+2399,282,2026-09-10,Credit Card
+2400,34,2026-09-10,Credit Card
+2401,111,2026-09-10,Bank Transfer
+2402,61,2026-09-10,Credit Card
+2403,260,2026-09-11,Bank Transfer
+2404,154,2026-09-11,Credit Card
+2405,90,2026-09-11,Bank Transfer
+2406,18,2026-09-12,Credit Card
+2407,281,2026-09-12,Credit Card
+2408,225,2026-09-12,Cash on Delivery
+2409,137,2026-09-12,PayPal
+2410,158,2026-09-12,Bank Transfer
+2411,194,2026-09-13,PayPal
+2412,38,2026-09-13,Cash on Delivery
+2413,201,2026-09-13,PayPal
+2414,32,2026-09-13,PayPal
+2415,17,2026-09-14,Credit Card
+2416,262,2026-09-14,Bank Transfer
+2417,197,2026-09-14,Cash on Delivery
+2418,289,2026-09-14,Cash on Delivery
+2419,217,2026-09-14,Bank Transfer
+2420,215,2026-09-14,PayPal
+2421,235,2026-09-15,Bank Transfer
+2422,13,2026-09-15,PayPal
+2423,47,2026-09-15,Bank Transfer
+2424,93,2026-09-15,PayPal
+2425,269,2026-09-15,Credit Card
+2426,109,2026-09-16,Bank Transfer
+2427,238,2026-09-16,Cash on Delivery
+2428,265,2026-09-16,Credit Card
+2429,122,2026-09-16,Cash on Delivery
+2430,80,2026-09-17,Cash on Delivery
+2431,264,2026-09-18,PayPal
+2432,1,2026-09-18,Credit Card
+2433,275,2026-09-18,PayPal
+2434,130,2026-09-18,Credit Card
+2435,57,2026-09-18,Credit Card
+2436,66,2026-09-19,Credit Card
+2437,225,2026-09-20,Cash on Delivery
+2438,22,2026-09-20,PayPal
+2439,25,2026-09-20,Cash on Delivery
+2440,119,2026-09-20,Cash on Delivery
+2441,68,2026-09-21,Credit Card
+2442,46,2026-09-21,Cash on Delivery
+2443,194,2026-09-21,Credit Card
+2444,135,2026-09-22,PayPal
+2445,291,2026-09-22,Credit Card
+2446,257,2026-09-22,Credit Card
+2447,21,2026-09-22,Cash on Delivery
+2448,293,2026-09-22,Cash on Delivery
+2449,154,2026-09-22,Credit Card
+2450,291,2026-09-23,Cash on Delivery
+2451,233,2026-09-23,PayPal
+2452,61,2026-09-23,Credit Card
+2453,285,2026-09-23,Bank Transfer
+2454,274,2026-09-23,Cash on Delivery
+2455,209,2026-09-23,PayPal
+2456,113,2026-09-24,PayPal
+2457,188,2026-09-24,Credit Card
+2458,40,2026-09-25,Credit Card
+2459,137,2026-09-25,Bank Transfer
+2460,233,2026-09-25,Cash on Delivery
+2461,289,2026-09-26,Cash on Delivery
+2462,221,2026-09-26,PayPal
+2463,12,2026-09-26,Credit Card
+2464,205,2026-09-26,PayPal
+2465,94,2026-09-26,Credit Card
+2466,123,2026-09-26,Bank Transfer
+2467,198,2026-09-27,Credit Card
+2468,127,2026-09-27,PayPal
+2469,291,2026-09-27,Cash on Delivery
+2470,10,2026-09-28,Credit Card
+2471,183,2026-09-28,PayPal
+2472,229,2026-09-28,Credit Card
+2473,222,2026-09-28,Cash on Delivery
+2474,255,2026-09-28,PayPal
+2475,211,2026-09-28,Bank Transfer
+2476,68,2026-09-28,Cash on Delivery
+2477,143,2026-09-29,Credit Card
+2478,79,2026-09-29,Cash on Delivery
+2479,167,2026-09-29,Credit Card
+2480,248,2026-09-29,PayPal
+2481,238,2026-09-29,PayPal
+2482,155,2026-09-29,PayPal
+2483,45,2026-09-30,Cash on Delivery
+2484,194,2026-09-30,Bank Transfer
+2485,96,2026-09-30,Cash on Delivery
+2486,181,2026-09-30,PayPal
+2487,117,2026-10-01,PayPal
+2488,114,2026-10-02,Bank Transfer
+2489,45,2026-10-02,Bank Transfer
+2490,236,2026-10-04,Credit Card
+2491,259,2026-10-04,PayPal
+2492,252,2026-10-04,Credit Card
+2493,114,2026-10-04,PayPal
+2494,135,2026-10-05,Bank Transfer
+2495,111,2026-10-05,PayPal
+2496,55,2026-10-05,Bank Transfer
+2497,92,2026-10-05,Bank Transfer
+2498,246,2026-10-06,PayPal
+2499,273,2026-10-06,Credit Card
+2500,4,2026-10-06,Cash on Delivery
+2501,77,2026-10-06,Credit Card
+2502,90,2026-10-06,Cash on Delivery
+2503,205,2026-10-07,PayPal
+2504,186,2026-10-07,Bank Transfer
+2505,220,2026-10-07,Bank Transfer
+2506,169,2026-10-08,Cash on Delivery
+2507,109,2026-10-08,Bank Transfer
+2508,10,2026-10-08,Bank Transfer
+2509,255,2026-10-08,Credit Card
+2510,158,2026-10-09,Credit Card
+2511,233,2026-10-10,Cash on Delivery
+2512,243,2026-10-11,PayPal
+2513,252,2026-10-11,Cash on Delivery
+2514,225,2026-10-11,Cash on Delivery
+2515,296,2026-10-11,Cash on Delivery
+2516,47,2026-10-11,Cash on Delivery
+2517,24,2026-10-12,PayPal
+2518,181,2026-10-12,Credit Card
+2519,146,2026-10-12,Cash on Delivery
+2520,1,2026-10-12,PayPal
+2521,206,2026-10-13,Bank Transfer
+2522,219,2026-10-13,Credit Card
+2523,162,2026-10-13,PayPal
+2524,96,2026-10-13,Cash on Delivery
+2525,190,2026-10-14,Cash on Delivery
+2526,180,2026-10-14,Credit Card
+2527,106,2026-10-14,Cash on Delivery
+2528,287,2026-10-14,Bank Transfer
+2529,135,2026-10-15,Bank Transfer
+2530,157,2026-10-15,Credit Card
+2531,297,2026-10-15,Cash on Delivery
+2532,270,2026-10-15,PayPal
+2533,257,2026-10-15,Cash on Delivery
+2534,273,2026-10-16,Bank Transfer
+2535,54,2026-10-16,Credit Card
+2536,168,2026-10-16,Bank Transfer
+2537,242,2026-10-16,PayPal
+2538,155,2026-10-16,Bank Transfer
+2539,15,2026-10-16,PayPal
+2540,171,2026-10-17,Cash on Delivery
+2541,299,2026-10-17,Bank Transfer
+2542,134,2026-10-17,Bank Transfer
+2543,278,2026-10-18,Bank Transfer
+2544,94,2026-10-18,PayPal
+2545,235,2026-10-18,Bank Transfer
+2546,10,2026-10-18,Bank Transfer
+2547,259,2026-10-19,Cash on Delivery
+2548,161,2026-10-19,PayPal
+2549,250,2026-10-19,Cash on Delivery
+2550,107,2026-10-19,Bank Transfer
+2551,188,2026-10-21,Credit Card
+2552,217,2026-10-21,Cash on Delivery
+2553,103,2026-10-21,PayPal
+2554,294,2026-10-22,Credit Card
+2555,113,2026-10-22,PayPal
+2556,187,2026-10-22,Credit Card
+2557,128,2026-10-22,Credit Card
+2558,29,2026-10-22,Credit Card
+2559,133,2026-10-23,Cash on Delivery
+2560,68,2026-10-23,Credit Card
+2561,298,2026-10-23,Credit Card
+2562,84,2026-10-23,PayPal
+2563,53,2026-10-25,Cash on Delivery
+2564,26,2026-10-25,Cash on Delivery
+2565,241,2026-10-25,PayPal
+2566,21,2026-10-25,Bank Transfer
+2567,232,2026-10-26,Credit Card
+2568,25,2026-10-27,Credit Card
+2569,26,2026-10-27,Credit Card
+2570,181,2026-10-27,Credit Card
+2571,253,2026-10-27,Credit Card
+2572,286,2026-10-28,Cash on Delivery
+2573,77,2026-10-28,PayPal
+2574,193,2026-10-28,Bank Transfer
+2575,277,2026-10-29,PayPal
+2576,258,2026-10-29,Cash on Delivery
+2577,194,2026-10-30,Bank Transfer
+2578,98,2026-10-30,Cash on Delivery
+2579,163,2026-10-30,Cash on Delivery
+2580,243,2026-10-30,Bank Transfer
+2581,9,2026-10-30,Cash on Delivery
+2582,278,2026-10-31,Credit Card
+2583,78,2026-11-02,Bank Transfer
+2584,211,2026-11-02,PayPal
+2585,163,2026-11-02,Bank Transfer
+2586,93,2026-11-03,Credit Card
+2587,283,2026-11-03,Bank Transfer
+2588,55,2026-11-03,PayPal
+2589,294,2026-11-03,PayPal
+2590,78,2026-11-03,Credit Card
+2591,58,2026-11-04,Bank Transfer
+2592,5,2026-11-05,Credit Card
+2593,135,2026-11-05,Credit Card
+2594,292,2026-11-05,Cash on Delivery
+2595,206,2026-11-06,Bank Transfer
+2596,152,2026-11-06,PayPal
+2597,224,2026-11-06,PayPal
+2598,157,2026-11-06,Credit Card
+2599,130,2026-11-06,PayPal
+2600,262,2026-11-06,Credit Card
+2601,209,2026-11-08,Bank Transfer
+2602,264,2026-11-08,PayPal
+2603,11,2026-11-08,Credit Card
+2604,32,2026-11-08,Credit Card
+2605,279,2026-11-08,Cash on Delivery
+2606,168,2026-11-08,PayPal
+2607,83,2026-11-08,Cash on Delivery
+2608,32,2026-11-08,Credit Card
+2609,285,2026-11-09,PayPal
+2610,278,2026-11-09,Cash on Delivery
+2611,223,2026-11-09,Bank Transfer
+2612,98,2026-11-09,PayPal
+2613,51,2026-11-09,PayPal
+2614,245,2026-11-09,Bank Transfer
+2615,253,2026-11-09,Cash on Delivery
+2616,217,2026-11-10,Bank Transfer
+2617,52,2026-11-10,Bank Transfer
+2618,240,2026-11-10,Cash on Delivery
+2619,297,2026-11-10,PayPal
+2620,205,2026-11-11,Cash on Delivery
+2621,71,2026-11-11,Bank Transfer
+2622,167,2026-11-11,PayPal
+2623,70,2026-11-11,Credit Card
+2624,156,2026-11-11,Credit Card
+2625,235,2026-11-12,Bank Transfer
+2626,142,2026-11-12,Credit Card
+2627,211,2026-11-12,Cash on Delivery
+2628,275,2026-11-13,Credit Card
+2629,6,2026-11-13,PayPal
+2630,235,2026-11-13,Credit Card
+2631,139,2026-11-13,Bank Transfer
+2632,277,2026-11-13,PayPal
+2633,157,2026-11-13,PayPal
+2634,77,2026-11-13,Cash on Delivery
+2635,207,2026-11-14,Credit Card
+2636,50,2026-11-14,Bank Transfer
+2637,230,2026-11-14,Credit Card
+2638,18,2026-11-14,Credit Card
+2639,219,2026-11-14,Bank Transfer
+2640,139,2026-11-14,Bank Transfer
+2641,248,2026-11-14,Bank Transfer
+2642,20,2026-11-14,Cash on Delivery
+2643,177,2026-11-14,Cash on Delivery
+2644,5,2026-11-14,Bank Transfer
+2645,16,2026-11-14,Bank Transfer
+2646,88,2026-11-15,Credit Card
+2647,251,2026-11-15,Credit Card
+2648,53,2026-11-15,PayPal
+2649,202,2026-11-15,PayPal
+2650,74,2026-11-15,Cash on Delivery
+2651,178,2026-11-15,Bank Transfer
+2652,88,2026-11-16,Bank Transfer
+2653,60,2026-11-16,Bank Transfer
+2654,271,2026-11-16,Credit Card
+2655,158,2026-11-16,Bank Transfer
+2656,225,2026-11-16,Bank Transfer
+2657,183,2026-11-16,Bank Transfer
+2658,251,2026-11-16,Credit Card
+2659,216,2026-11-16,Credit Card
+2660,123,2026-11-16,PayPal
+2661,244,2026-11-17,PayPal
+2662,223,2026-11-17,PayPal
+2663,157,2026-11-17,Cash on Delivery
+2664,26,2026-11-17,Credit Card
+2665,245,2026-11-17,PayPal
+2666,194,2026-11-17,PayPal
+2667,295,2026-11-17,Bank Transfer
+2668,300,2026-11-18,Credit Card
+2669,273,2026-11-18,Bank Transfer
+2670,210,2026-11-19,Bank Transfer
+2671,265,2026-11-19,Bank Transfer
+2672,293,2026-11-19,Bank Transfer
+2673,27,2026-11-19,PayPal
+2674,276,2026-11-19,Credit Card
+2675,232,2026-11-20,Credit Card
+2676,51,2026-11-20,Bank Transfer
+2677,54,2026-11-21,Credit Card
+2678,271,2026-11-21,Bank Transfer
+2679,276,2026-11-21,Credit Card
+2680,86,2026-11-21,Credit Card
+2681,217,2026-11-21,PayPal
+2682,276,2026-11-21,Credit Card
+2683,11,2026-11-21,Credit Card
+2684,300,2026-11-21,Credit Card
+2685,65,2026-11-21,Cash on Delivery
+2686,219,2026-11-21,Credit Card
+2687,168,2026-11-21,Credit Card
+2688,168,2026-11-21,Credit Card
+2689,206,2026-11-21,Credit Card
+2690,72,2026-11-21,Cash on Delivery
+2691,261,2026-11-21,Cash on Delivery
+2692,31,2026-11-22,Credit Card
+2693,150,2026-11-22,Cash on Delivery
+2694,193,2026-11-22,PayPal
+2695,202,2026-11-22,Credit Card
+2696,94,2026-11-22,Cash on Delivery
+2697,216,2026-11-22,Cash on Delivery
+2698,212,2026-11-23,Credit Card
+2699,237,2026-11-23,Bank Transfer
+2700,136,2026-11-23,Credit Card
+2701,70,2026-11-23,Cash on Delivery
+2702,215,2026-11-23,PayPal
+2703,271,2026-11-23,PayPal
+2704,215,2026-11-23,Cash on Delivery
+2705,89,2026-11-24,Bank Transfer
+2706,233,2026-11-24,PayPal
+2707,62,2026-11-24,Credit Card
+2708,258,2026-11-24,Credit Card
+2709,244,2026-11-25,Cash on Delivery
+2710,120,2026-11-25,Credit Card
+2711,179,2026-11-25,PayPal
+2712,86,2026-11-25,Credit Card
+2713,18,2026-11-25,Bank Transfer
+2714,254,2026-11-25,Bank Transfer
+2715,82,2026-11-26,Bank Transfer
+2716,248,2026-11-26,Bank Transfer
+2717,74,2026-11-26,Bank Transfer
+2718,295,2026-11-26,Cash on Delivery
+2719,153,2026-11-26,PayPal
+2720,89,2026-11-26,Cash on Delivery
+2721,27,2026-11-26,Credit Card
+2722,51,2026-11-26,Cash on Delivery
+2723,87,2026-11-27,Credit Card
+2724,172,2026-11-27,PayPal
+2725,279,2026-11-27,Credit Card
+2726,244,2026-11-28,Bank Transfer
+2727,254,2026-11-28,PayPal
+2728,237,2026-11-28,PayPal
+2729,56,2026-11-28,PayPal
+2730,73,2026-11-28,PayPal
+2731,144,2026-11-29,Cash on Delivery
+2732,292,2026-11-29,PayPal
+2733,233,2026-11-29,Bank Transfer
+2734,151,2026-11-30,PayPal
+2735,8,2026-11-30,PayPal
+2736,9,2026-11-30,Bank Transfer
+2737,12,2026-11-30,PayPal
+2738,49,2026-11-30,PayPal
+2739,154,2026-11-30,Credit Card
+2740,277,2026-11-30,Bank Transfer
+2741,68,2026-11-30,Credit Card
+2742,164,2026-11-30,Credit Card
+2743,275,2026-11-30,Cash on Delivery
+2744,110,2026-11-30,Cash on Delivery
+2745,262,2026-11-30,PayPal
+2746,150,2026-11-30,PayPal
+2747,271,2026-12-01,PayPal
+2748,277,2026-12-01,Bank Transfer
+2749,271,2026-12-01,Cash on Delivery
+2750,34,2026-12-01,PayPal
+2751,184,2026-12-01,Bank Transfer
+2752,2,2026-12-01,Credit Card
+2753,266,2026-12-01,Cash on Delivery
+2754,123,2026-12-01,Credit Card
+2755,267,2026-12-01,Credit Card
+2756,208,2026-12-02,Credit Card
+2757,197,2026-12-02,PayPal
+2758,234,2026-12-02,Cash on Delivery
+2759,278,2026-12-02,Bank Transfer
+2760,126,2026-12-02,Credit Card
+2761,264,2026-12-02,Bank Transfer
+2762,126,2026-12-02,Cash on Delivery
+2763,285,2026-12-03,Bank Transfer
+2764,10,2026-12-03,PayPal
+2765,123,2026-12-03,Bank Transfer
+2766,129,2026-12-03,Bank Transfer
+2767,30,2026-12-03,PayPal
+2768,260,2026-12-03,PayPal
+2769,148,2026-12-03,Credit Card
+2770,178,2026-12-03,Credit Card
+2771,211,2026-12-04,Bank Transfer
+2772,5,2026-12-04,Bank Transfer
+2773,49,2026-12-04,PayPal
+2774,168,2026-12-04,Bank Transfer
+2775,238,2026-12-05,PayPal
+2776,13,2026-12-05,Credit Card
+2777,125,2026-12-05,PayPal
+2778,36,2026-12-05,Bank Transfer
+2779,136,2026-12-05,Bank Transfer
+2780,223,2026-12-05,Bank Transfer
+2781,196,2026-12-05,Credit Card
+2782,154,2026-12-06,Cash on Delivery
+2783,46,2026-12-06,Bank Transfer
+2784,159,2026-12-06,Cash on Delivery
+2785,216,2026-12-06,Credit Card
+2786,202,2026-12-06,Cash on Delivery
+2787,215,2026-12-06,Cash on Delivery
+2788,227,2026-12-07,Cash on Delivery
+2789,297,2026-12-07,Credit Card
+2790,56,2026-12-07,Bank Transfer
+2791,158,2026-12-07,Cash on Delivery
+2792,183,2026-12-07,PayPal
+2793,145,2026-12-07,Credit Card
+2794,253,2026-12-07,PayPal
+2795,238,2026-12-07,PayPal
+2796,120,2026-12-07,Bank Transfer
+2797,257,2026-12-07,PayPal
+2798,142,2026-12-08,Cash on Delivery
+2799,133,2026-12-08,Credit Card
+2800,160,2026-12-08,PayPal
+2801,206,2026-12-08,Credit Card
+2802,255,2026-12-08,PayPal
+2803,104,2026-12-10,PayPal
+2804,54,2026-12-10,Cash on Delivery
+2805,142,2026-12-10,Credit Card
+2806,244,2026-12-10,Credit Card
+2807,239,2026-12-10,Cash on Delivery
+2808,199,2026-12-10,PayPal
+2809,51,2026-12-10,Bank Transfer
+2810,175,2026-12-10,PayPal
+2811,86,2026-12-10,Cash on Delivery
+2812,240,2026-12-10,Credit Card
+2813,219,2026-12-10,Credit Card
+2814,241,2026-12-10,PayPal
