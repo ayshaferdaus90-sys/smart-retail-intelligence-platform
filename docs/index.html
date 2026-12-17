@@ -173,6 +173,38 @@
   }
   .sale-msg.ok { background: #e8f5ec; color: #2f7a4f; display: block; }
   .sale-msg.err { background: #fbe9e9; color: #b33; display: block; }
+
+  .view-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .view-toggle button {
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    padding: 8px 20px;
+    border-radius: 999px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .view-toggle button.active {
+    background: var(--accent);
+    color: white;
+    border-color: var(--accent);
+  }
+  .weekly-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 20px;
+  }
+  .weekly-card h2 { margin: 0 0 2px; font-size: 17px; }
+  .weekly-card .sub { font-size: 12.5px; color: var(--muted); margin-bottom: 10px; }
+  .weekly-card canvas { max-height: 320px; }
 </style>
 </head>
 <body>
@@ -203,15 +235,29 @@
     <div id="saleMsg" class="sale-msg"></div>
   </div>
 
+  <div class="view-toggle">
+    <button id="btnMonthly" class="active" onclick="switchView('monthly')">Monthly (by category)</button>
+    <button id="btnWeekly" onclick="switchView('weekly')">Weekly (total)</button>
+  </div>
+
   <button class="refresh-btn" onclick="loadAll()">🔄 Refresh</button>
 
   <div id="status" class="status">Loading data... (first load can take 30-60s while the server wakes up)</div>
-  <div id="content" style="display:none;">
+
+  <div id="monthlyView" style="display:none;">
     <div id="totalCard" class="total-card">
       <div class="label">Total Revenue This Month (All Categories)</div>
       <div class="value" id="totalValue">—</div>
     </div>
     <div class="grid" id="grid"></div>
+  </div>
+
+  <div id="weeklyView" style="display:none;">
+    <div class="weekly-card">
+      <h2>Total Revenue — Weekly</h2>
+      <div class="sub">Actual revenue by week, plus next 8 weeks forecast (all categories combined)</div>
+      <canvas id="weeklyChart"></canvas>
+    </div>
   </div>
 
   <footer>
@@ -240,14 +286,32 @@ function fmtMoney(n) {
 }
 
 const charts = {};
+let currentView = "monthly";
+
+function switchView(view) {
+  currentView = view;
+  document.getElementById("btnMonthly").classList.toggle("active", view === "monthly");
+  document.getElementById("btnWeekly").classList.toggle("active", view === "weekly");
+  document.getElementById("monthlyView").style.display = view === "monthly" ? "block" : "none";
+  document.getElementById("weeklyView").style.display = view === "weekly" ? "block" : "none";
+  loadAll();
+}
 
 async function loadAll() {
+  if (currentView === "weekly") {
+    await loadWeekly();
+  } else {
+    await loadMonthly();
+  }
+}
+
+async function loadMonthly() {
   const statusEl = document.getElementById("status");
-  const contentEl = document.getElementById("content");
+  const viewEl = document.getElementById("monthlyView");
   statusEl.style.display = "block";
   statusEl.className = "status";
   statusEl.textContent = "Loading data... (first load can take 30-60s while the server wakes up)";
-  contentEl.style.display = "none";
+  viewEl.style.display = "none";
 
   try {
     const res = await fetch(API_BASE + "/forecast/category", { cache: "no-store" });
@@ -255,11 +319,92 @@ async function loadAll() {
     const data = await res.json();
     render(data);
     statusEl.style.display = "none";
-    contentEl.style.display = "block";
+    viewEl.style.display = "block";
   } catch (err) {
     statusEl.className = "status error";
     statusEl.textContent = "⚠️ Couldn't load data: " + err.message + " — please try again in a moment (the server may still be waking up).";
   }
+}
+
+async function loadWeekly() {
+  const statusEl = document.getElementById("status");
+  const viewEl = document.getElementById("weeklyView");
+  statusEl.style.display = "block";
+  statusEl.className = "status";
+  statusEl.textContent = "Loading data... (first load can take 30-60s while the server wakes up)";
+  viewEl.style.display = "none";
+
+  try {
+    const res = await fetch(API_BASE + "/forecast/weekly", { cache: "no-store" });
+    if (!res.ok) throw new Error("Server responded " + res.status);
+    const data = await res.json();
+    renderWeekly(data);
+    statusEl.style.display = "none";
+    viewEl.style.display = "block";
+  } catch (err) {
+    statusEl.className = "status error";
+    statusEl.textContent = "⚠️ Couldn't load data: " + err.message + " — please try again in a moment (the server may still be waking up).";
+  }
+}
+
+function fmtWeek(dateStr) {
+  const d = new Date(dateStr);
+  return (d.getMonth() + 1) + "/" + d.getDate();
+}
+
+function renderWeekly(data) {
+  const actual = data.actual;
+  const forecast = data.forecast;
+  const color = "#b5486f";
+
+  const labels = [...actual.map(p => fmtWeek(p.date)), ...forecast.map(p => fmtWeek(p.date))];
+  const actualData = [...actual.map(p => p.revenue), ...Array(forecast.length).fill(null)];
+  const forecastData = [...Array(actual.length - 1).fill(null), actual[actual.length-1].revenue, ...forecast.map(p => p.revenue)];
+
+  const ctx = document.getElementById("weeklyChart").getContext("2d");
+  if (charts["__weekly"]) charts["__weekly"].destroy();
+  charts["__weekly"] = new Chart(ctx, {
+    type: "line",
+    data: {
+      labels,
+      datasets: [
+        {
+          label: "Actual",
+          data: actualData,
+          borderColor: color,
+          backgroundColor: color + "22",
+          fill: true,
+          tension: 0.3,
+          pointRadius: 2,
+        },
+        {
+          label: "Forecast",
+          data: forecastData,
+          borderColor: color,
+          borderDash: [6, 4],
+          backgroundColor: "transparent",
+          tension: 0.3,
+          pointRadius: 2,
+        }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { labels: { font: { size: 11 } } },
+        tooltip: {
+          callbacks: {
+            label: (ctx) => ctx.dataset.label + ": " + fmtMoney(ctx.parsed.y)
+          }
+        }
+      },
+      scales: {
+        x: { ticks: { font: { size: 10 } } },
+        y: { ticks: { font: { size: 10 }, callback: (v) => "€" + (v/1000) + "k" } }
+      }
+    }
+  });
 }
 
 function render(data) {
