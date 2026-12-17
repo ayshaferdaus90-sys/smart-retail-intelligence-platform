@@ -1,0 +1,14 @@
+# Render Blueprint — lets Render create the web service from this repo
+# in one step (New + > Blueprint, point it at this repo).
+# DATABASE_URL must be set manually in the Render dashboard (Environment tab)
+# to your cloud Postgres connection string (Supabase/Neon) — never commit
+# real credentials to this file or the repo.
+services:
+  - type: web
+    name: smart-retail-forecast-api
+    runtime: docker
+    rootDir: api
+    plan: free
+    envVars:
+      - key: DATABASE_URL
+        sync: false

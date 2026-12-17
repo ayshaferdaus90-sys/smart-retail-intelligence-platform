@@ -1,0 +1,188 @@
+"""
+Layer 4 — Live forecasting API for the Smart Retail Intelligence Platform.
+
+Wraps the Layer 3 Holt-Winters forecasting logic in a small FastAPI service
+so it can be deployed and called over the internet (e.g. from a resume link,
+a demo, or another app).
+
+Reads the Postgres connection string from the DATABASE_URL environment
+variable instead of a hardcoded localhost connection, so the same code runs
+locally and on a cloud host (Render/Railway) pointed at a cloud database
+(Supabase/Neon).
+
+Endpoints:
+  GET /health              -> {"status": "ok"}
+  GET /forecast/monthly    -> next 6 months, actual + forecast + 95% CI
+  GET /forecast/weekly     -> next 8 weeks, actual + forecast
+  GET /forecast            -> both, combined
+
+Run locally:
+  export DATABASE_URL="postgresql://user:pass@host:5432/dbname"
+  uvicorn app:app --reload --port 8000
+"""
+import os
+import warnings
+from functools import lru_cache
+from datetime import datetime, timedelta
+
+import numpy as np
+import pandas as pd
+from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
+from sqlalchemy import create_engine
+from statsmodels.tsa.holtwinters import ExponentialSmoothing
+
+warnings.filterwarnings("ignore")
+
+DATABASE_URL = os.environ.get(
+    "DATABASE_URL",
+    "postgresql://ayeshaferdausdrishty@localhost:5432/ayeshaferdausdrishty",
+)
+
+HORIZON_MONTHS = 6
+HORIZON_WEEKS = 8
+CACHE_SECONDS = 15 * 60  # recompute at most every 15 minutes
+
+app = FastAPI(
+    title="Smart Retail Intelligence Platform — Forecast API",
+    description="Holt-Winters sales forecasting over live retail order data.",
+    version="1.0.0",
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["GET"],
+    allow_headers=["*"],
+)
+
+
+def _load_daily_revenue() -> pd.Series:
+    engine = create_engine(DATABASE_URL)
+    query = """
+        SELECT o.order_date, oi.quantity, oi.unit_price
+        FROM orders o
+        JOIN order_items oi ON oi.order_id = o.order_id
+    """
+    try:
+        merged = pd.read_sql(query, engine, parse_dates=["order_date"])
+    except Exception as exc:  # noqa: BLE001
+        raise HTTPException(status_code=503, detail=f"Database unavailable: {exc}") from exc
+
+    merged["revenue"] = merged["quantity"] * merged["unit_price"]
+    daily = merged.groupby("order_date")["revenue"].sum().sort_index()
+    full_idx = pd.date_range(daily.index.min(), daily.index.max(), freq="D")
+    daily = daily.reindex(full_idx, fill_value=0.0)
+    daily.index.name = "date"
+    return daily
+
+
+def _monthly_series(daily: pd.Series) -> pd.Series:
+    monthly_full = daily.resample("MS").sum()
+    last_month_start = daily.index.max().replace(day=1)
+    if daily.index.max() < (last_month_start + pd.offsets.MonthEnd(0)):
+        return monthly_full.iloc[:-1]
+    return monthly_full
+
+
+def _weekly_series(daily: pd.Series) -> pd.Series:
+    weekly_full = daily.resample("W-MON").sum()
+    last_week_day_count = daily.resample("W-MON").count().iloc[-1]
+    return weekly_full.iloc[:-1] if last_week_day_count < 7 else weekly_full
+
+
+def _compute_forecasts() -> dict:
+    daily = _load_daily_revenue()
+    monthly = _monthly_series(daily)
+    weekly = _weekly_series(daily)
+
+    monthly_model = ExponentialSmoothing(
+        monthly, trend="add", seasonal="add", seasonal_periods=12,
+        initialization_method="estimated",
+    ).fit(optimized=True)
+    monthly_forecast = monthly_model.forecast(HORIZON_MONTHS)
+    monthly_forecast.index = pd.date_range(
+        monthly.index[-1] + pd.offsets.MonthBegin(1), periods=HORIZON_MONTHS, freq="MS"
+    )
+    resid = monthly_model.resid
+    rmse = float(np.sqrt(np.mean(resid**2)))
+    ci_band = 1.96 * rmse
+
+    weekly_model = ExponentialSmoothing(
+        weekly, trend="add", seasonal="add", seasonal_periods=52,
+        initialization_method="estimated",
+    ).fit(optimized=True)
+    weekly_forecast = weekly_model.forecast(HORIZON_WEEKS)
+    weekly_forecast.index = pd.date_range(
+        weekly.index[-1] + pd.Timedelta(weeks=1), periods=HORIZON_WEEKS, freq="W-MON"
+    )
+
+    return {
+        "generated_at": datetime.utcnow().isoformat() + "Z",
+        "monthly": {
+            "actual": [
+                {"date": d.strftime("%Y-%m-%d"), "revenue": round(float(v), 2)}
+                for d, v in monthly.items()
+            ],
+            "forecast": [
+                {
+                    "date": d.strftime("%Y-%m-%d"),
+                    "revenue": round(float(v), 2),
+                    "lower_95": round(float(v - ci_band), 2),
+                    "upper_95": round(float(v + ci_band), 2),
+                }
+                for d, v in monthly_forecast.items()
+            ],
+            "rmse": round(rmse, 2),
+        },
+        "weekly": {
+            "actual": [
+                {"date": d.strftime("%Y-%m-%d"), "revenue": round(float(v), 2)}
+                for d, v in weekly.items()
+            ],
+            "forecast": [
+                {"date": d.strftime("%Y-%m-%d"), "revenue": round(float(v), 2)}
+                for d, v in weekly_forecast.items()
+            ],
+        },
+    }
+
+
+class _TimedCache:
+    """Tiny time-bucketed cache so repeated hits within CACHE_SECONDS don't
+    refit the model every request (Holt-Winters fit is the expensive part)."""
+
+    def __init__(self, ttl_seconds: int):
+        self.ttl = ttl_seconds
+        self._value = None
+        self._computed_at = None
+
+    def get(self):
+        now = datetime.utcnow()
+        if self._value is None or (now - self._computed_at) > timedelta(seconds=self.ttl):
+            self._value = _compute_forecasts()
+            self._computed_at = now
+        return self._value
+
+
+_cache = _TimedCache(CACHE_SECONDS)
+
+
+@app.get("/health")
+def health():
+    return {"status": "ok"}
+
+
+@app.get("/forecast")
+def forecast():
+    return _cache.get()
+
+
+@app.get("/forecast/monthly")
+def forecast_monthly():
+    return _cache.get()["monthly"]
+
+
+@app.get("/forecast/weekly")
+def forecast_weekly():
+    return _cache.get()["weekly"]

@@ -1,8 +1,13 @@
 # Smart Retail Intelligence Platform
 
 A 4-layer portfolio project simulating an end-to-end retail analytics pipeline:
-synthetic data generation, a relational database, a BI dashboard, and a
-Python-based sales forecasting model.
+synthetic data generation, a relational database, a BI dashboard, a
+Python-based sales forecasting model, and a deployed REST API.
+
+> **CV / resume one-liner:**
+> Designed and built a 4-layer retail analytics platform — PostgreSQL data
+> model, Power BI dashboard, and a Holt-Winters sales forecasting model
+> deployed as a live REST API (FastAPI + Docker) on \<hosting provider\>.
 
 ## Layers
 
@@ -32,12 +37,27 @@ Python-based sales forecasting model.
    - `forecast_sales.py` is a CSV-only variant of the same logic, useful
      for environments without direct database access.
 
-4. **(Planned)** — API layer / further deployment.
+4. **Live Forecast API (FastAPI + Docker)** — `api/app.py` wraps the same
+   Holt-Winters logic from Layer 3 behind a small REST API, so the
+   forecast can be called over the internet instead of run manually.
+   - `GET /health` — liveness check
+   - `GET /forecast` — combined monthly + weekly actual/forecast data
+   - `GET /forecast/monthly`, `GET /forecast/weekly` — individual series
+   - Reads its database connection from a `DATABASE_URL` environment
+     variable (not hardcoded), so the same code runs locally against the
+     local PostgreSQL database and in the cloud against a hosted
+     PostgreSQL instance (e.g. Supabase, Neon).
+   - Results are cached for 15 minutes so repeated requests don't refit
+     the model every time.
+   - Containerized with a `Dockerfile`; `render.yaml` is a ready-made
+     Render Blueprint for one-step deployment.
+   - **Live URL:** _see badge at the top of this README once deployed_
 
 ## Tech Stack
 
 - Python: pandas, numpy, SQLAlchemy, psycopg2, statsmodels, matplotlib
-- PostgreSQL
+- FastAPI, uvicorn, Docker
+- PostgreSQL (local for development; cloud-hosted for the live API)
 - Power BI
 - conda (environment management)
 
@@ -55,6 +75,16 @@ python3 check_tables.py
 
 # 3. Run the forecast (reads directly from PostgreSQL)
 python3 forecast_sales_db.py
+```
+
+### Running the API locally
+
+```bash
+cd api
+pip install -r requirements.txt
+export DATABASE_URL="postgresql://user:password@localhost:5432/dbname"
+uvicorn app:app --reload --port 8000
+# then open http://localhost:8000/docs for interactive API docs
 ```
 
 ## Key Insight
