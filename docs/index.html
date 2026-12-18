@@ -521,6 +521,7 @@ async function submitSale() {
   const dateVal = document.getElementById("saleDate").value;
 
   if (!productId) {
+    msg.style.display = "";
     msg.className = "sale-msg err";
     msg.textContent = "Please select a product.";
     return;
@@ -546,12 +547,14 @@ async function submitSale() {
       throw new Error(errBody.detail || ("Server responded " + res.status));
     }
     const result = await res.json();
+    msg.style.display = "";
     msg.className = "sale-msg ok";
     msg.textContent = `✅ Added: ${result.product_name} × ${result.quantity} = €${result.total} (Order #${result.order_id})`;
     document.getElementById("saleQty").value = 1;
     // forecast cache was invalidated server-side; refresh charts to reflect it
     loadAll();
   } catch (err) {
+    msg.style.display = "";
     msg.className = "sale-msg err";
     msg.textContent = "⚠️ Could not add sale: " + err.message;
   } finally {
